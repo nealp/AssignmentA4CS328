@@ -46,6 +46,19 @@ Use the locked feature columns for the Decision Tree and Random Forest. Add a ro
 
 **Final assignment pipeline** — The group selected M03, the tuned Random Forest with F03, before held-out evaluation. It scored 89.25% on validation and 88.89% on test. On test, it correctly classified 18 more coughs and 18 more throat clears than the tuned tree, and both models correctly classified 158 speech clips.
 
+## Optional expanded validation grids
+
+The follow-up reused the 16 locked MFCC features and the original fit and validation recordings. The tree grid tried 16 depth and minimum leaf-size combinations with Gini. The forest grid tried 48 depth, minimum leaf-size, and feature-sampling combinations with 100 trees. The grid winner for each model was chosen by validation accuracy.
+
+| Model | Settings | Validation accuracy | Cough recall | Throat-clear recall |
+| --- | --- | ---: | ---: | ---: |
+| Decision Tree, original | Depth 5, minimum leaf 1, Gini | 78.85% | 72.04% | 69.89% |
+| Decision Tree, expanded winner | Depth 5, minimum leaf 12, Gini | 79.57% | 67.74% | 76.34% |
+| Random Forest, original | 100 trees, unlimited depth, minimum leaf 4, `sqrt` features | 89.25% | 90.32% | 78.49% |
+| Random Forest, expanded winner | 100 trees, depth 12, minimum leaf 4, `sqrt` features | 90.32% | 91.40% | 80.65% |
+
+The expanded tree got two more validation clips right, trading lower cough recall for higher throat-clear recall. The expanded forest got three more clips right. These small differences on 31 validation recordings guided the paired experiment. M03 remains the original assignment result.
+
 ## Development notes
 
 | Date | Run or notebook section | How to reproduce | Decision, result, or open issue |
