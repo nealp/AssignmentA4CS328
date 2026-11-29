@@ -1,0 +1,1567 @@
+path,label,recording,symptoms
+data/cough/001_2026-09-10_01-43-59_1.wav,cough,1,No symptoms
+data/cough/001_2026-09-10_01-43-59_2.wav,cough,1,No symptoms
+data/cough/001_2026-09-10_01-43-59_3.wav,cough,1,No symptoms
+data/throat_clear/001_2026-09-10_01-43-59_1.wav,throat_clear,1,No symptoms
+data/throat_clear/001_2026-09-10_01-43-59_2.wav,throat_clear,1,No symptoms
+data/throat_clear/001_2026-09-10_01-43-59_3.wav,throat_clear,1,No symptoms
+data/speech/001_2026-09-10_01-43-59_1.wav,speech,1,No symptoms
+data/speech/001_2026-09-10_01-43-59_2.wav,speech,1,No symptoms
+data/speech/001_2026-09-10_01-43-59_3.wav,speech,1,No symptoms
+data/cough/002_2026-09-11_22-29-24_1.wav,cough,2,No symptoms
+data/cough/002_2026-09-11_22-29-24_2.wav,cough,2,No symptoms
+data/cough/002_2026-09-11_22-29-24_3.wav,cough,2,No symptoms
+data/throat_clear/002_2026-09-11_22-29-24_1.wav,throat_clear,2,No symptoms
+data/throat_clear/002_2026-09-11_22-29-24_2.wav,throat_clear,2,No symptoms
+data/throat_clear/002_2026-09-11_22-29-24_3.wav,throat_clear,2,No symptoms
+data/speech/002_2026-09-11_22-29-24_1.wav,speech,2,No symptoms
+data/speech/002_2026-09-11_22-29-24_2.wav,speech,2,No symptoms
+data/speech/002_2026-09-11_22-29-24_3.wav,speech,2,No symptoms
+data/cough/003_2026-09-13_21-35-44_1.wav,cough,3,No symptoms
+data/cough/003_2026-09-13_21-35-44_2.wav,cough,3,No symptoms
+data/cough/003_2026-09-13_21-35-44_3.wav,cough,3,No symptoms
+data/throat_clear/003_2026-09-13_21-35-44_1.wav,throat_clear,3,No symptoms
+data/throat_clear/003_2026-09-13_21-35-44_2.wav,throat_clear,3,No symptoms
+data/throat_clear/003_2026-09-13_21-35-44_3.wav,throat_clear,3,No symptoms
+data/speech/003_2026-09-13_21-35-44_1.wav,speech,3,No symptoms
+data/speech/003_2026-09-13_21-35-44_2.wav,speech,3,No symptoms
+data/speech/003_2026-09-13_21-35-44_3.wav,speech,3,No symptoms
+data/cough/004_2026-09-14_15-00-43_1.wav,cough,4,No symptoms
+data/cough/004_2026-09-14_15-00-43_2.wav,cough,4,No symptoms
+data/cough/004_2026-09-14_15-00-43_3.wav,cough,4,No symptoms
+data/throat_clear/004_2026-09-14_15-00-43_1.wav,throat_clear,4,No symptoms
+data/throat_clear/004_2026-09-14_15-00-43_2.wav,throat_clear,4,No symptoms
+data/throat_clear/004_2026-09-14_15-00-43_3.wav,throat_clear,4,No symptoms
+data/speech/004_2026-09-14_15-00-43_1.wav,speech,4,No symptoms
+data/speech/004_2026-09-14_15-00-43_2.wav,speech,4,No symptoms
+data/speech/004_2026-09-14_15-00-43_3.wav,speech,4,No symptoms
+data/cough/005_2026-09-14_16-56-41_1.wav,cough,5,No symptoms
+data/cough/005_2026-09-14_16-56-41_2.wav,cough,5,No symptoms
+data/cough/005_2026-09-14_16-56-41_3.wav,cough,5,No symptoms
+data/throat_clear/005_2026-09-14_16-56-41_1.wav,throat_clear,5,No symptoms
+data/throat_clear/005_2026-09-14_16-56-41_2.wav,throat_clear,5,No symptoms
+data/throat_clear/005_2026-09-14_16-56-41_3.wav,throat_clear,5,No symptoms
+data/speech/005_2026-09-14_16-56-41_1.wav,speech,5,No symptoms
+data/speech/005_2026-09-14_16-56-41_2.wav,speech,5,No symptoms
+data/speech/005_2026-09-14_16-56-41_3.wav,speech,5,No symptoms
+data/cough/006_2026-09-18_01-58-58_1.wav,cough,6,No symptoms
+data/cough/006_2026-09-18_01-58-58_2.wav,cough,6,No symptoms
+data/cough/006_2026-09-18_01-58-58_3.wav,cough,6,No symptoms
+data/throat_clear/006_2026-09-18_01-58-58_1.wav,throat_clear,6,No symptoms
+data/throat_clear/006_2026-09-18_01-58-58_2.wav,throat_clear,6,No symptoms
+data/throat_clear/006_2026-09-18_01-58-58_3.wav,throat_clear,6,No symptoms
+data/speech/006_2026-09-18_01-58-58_1.wav,speech,6,No symptoms
+data/speech/006_2026-09-18_01-58-58_2.wav,speech,6,No symptoms
+data/speech/006_2026-09-18_01-58-58_3.wav,speech,6,No symptoms
+data/cough/007_2026-09-18_03-26-25_1.wav,cough,7,Mild cold or allergy symptoms
+data/cough/007_2026-09-18_03-26-25_2.wav,cough,7,Mild cold or allergy symptoms
+data/cough/007_2026-09-18_03-26-25_3.wav,cough,7,Mild cold or allergy symptoms
+data/throat_clear/007_2026-09-18_03-26-25_1.wav,throat_clear,7,Mild cold or allergy symptoms
+data/throat_clear/007_2026-09-18_03-26-25_2.wav,throat_clear,7,Mild cold or allergy symptoms
+data/throat_clear/007_2026-09-18_03-26-25_3.wav,throat_clear,7,Mild cold or allergy symptoms
+data/speech/007_2026-09-18_03-26-25_1.wav,speech,7,Mild cold or allergy symptoms
+data/speech/007_2026-09-18_03-26-25_2.wav,speech,7,Mild cold or allergy symptoms
+data/speech/007_2026-09-18_03-26-25_3.wav,speech,7,Mild cold or allergy symptoms
+data/cough/008_2026-09-18_03-30-09_1.wav,cough,8,Mild cold or allergy symptoms
+data/cough/008_2026-09-18_03-30-09_2.wav,cough,8,Mild cold or allergy symptoms
+data/cough/008_2026-09-18_03-30-09_3.wav,cough,8,Mild cold or allergy symptoms
+data/throat_clear/008_2026-09-18_03-30-09_1.wav,throat_clear,8,Mild cold or allergy symptoms
+data/throat_clear/008_2026-09-18_03-30-09_2.wav,throat_clear,8,Mild cold or allergy symptoms
+data/throat_clear/008_2026-09-18_03-30-09_3.wav,throat_clear,8,Mild cold or allergy symptoms
+data/speech/008_2026-09-18_03-30-09_1.wav,speech,8,Mild cold or allergy symptoms
+data/speech/008_2026-09-18_03-30-09_2.wav,speech,8,Mild cold or allergy symptoms
+data/speech/008_2026-09-18_03-30-09_3.wav,speech,8,Mild cold or allergy symptoms
+data/cough/009_2026-09-18_18-57-58_1.wav,cough,9,No symptoms
+data/cough/009_2026-09-18_18-57-58_2.wav,cough,9,No symptoms
+data/cough/009_2026-09-18_18-57-58_3.wav,cough,9,No symptoms
+data/throat_clear/009_2026-09-18_18-57-58_1.wav,throat_clear,9,No symptoms
+data/throat_clear/009_2026-09-18_18-57-58_2.wav,throat_clear,9,No symptoms
+data/throat_clear/009_2026-09-18_18-57-58_3.wav,throat_clear,9,No symptoms
+data/speech/009_2026-09-18_18-57-58_1.wav,speech,9,No symptoms
+data/speech/009_2026-09-18_18-57-58_2.wav,speech,9,No symptoms
+data/speech/009_2026-09-18_18-57-58_3.wav,speech,9,No symptoms
+data/cough/010_2026-09-19_22-07-50_1.wav,cough,10,No symptoms
+data/cough/010_2026-09-19_22-07-50_2.wav,cough,10,No symptoms
+data/cough/010_2026-09-19_22-07-50_3.wav,cough,10,No symptoms
+data/throat_clear/010_2026-09-19_22-07-50_1.wav,throat_clear,10,No symptoms
+data/throat_clear/010_2026-09-19_22-07-50_2.wav,throat_clear,10,No symptoms
+data/throat_clear/010_2026-09-19_22-07-50_3.wav,throat_clear,10,No symptoms
+data/speech/010_2026-09-19_22-07-50_1.wav,speech,10,No symptoms
+data/speech/010_2026-09-19_22-07-50_2.wav,speech,10,No symptoms
+data/speech/010_2026-09-19_22-07-50_3.wav,speech,10,No symptoms
+data/cough/011_2026-09-25_02-55-15_1.wav,cough,11,No symptoms
+data/cough/011_2026-09-25_02-55-15_2.wav,cough,11,No symptoms
+data/cough/011_2026-09-25_02-55-15_3.wav,cough,11,No symptoms
+data/throat_clear/011_2026-09-25_02-55-15_1.wav,throat_clear,11,No symptoms
+data/throat_clear/011_2026-09-25_02-55-15_2.wav,throat_clear,11,No symptoms
+data/throat_clear/011_2026-09-25_02-55-15_3.wav,throat_clear,11,No symptoms
+data/speech/011_2026-09-25_02-55-15_1.wav,speech,11,No symptoms
+data/speech/011_2026-09-25_02-55-15_2.wav,speech,11,No symptoms
+data/speech/011_2026-09-25_02-55-15_3.wav,speech,11,No symptoms
+data/cough/012_2026-09-25_14-44-47_1.wav,cough,12,Mild cold or allergy symptoms
+data/cough/012_2026-09-25_14-44-47_2.wav,cough,12,Mild cold or allergy symptoms
+data/cough/012_2026-09-25_14-44-47_3.wav,cough,12,Mild cold or allergy symptoms
+data/throat_clear/012_2026-09-25_14-44-47_1.wav,throat_clear,12,Mild cold or allergy symptoms
+data/throat_clear/012_2026-09-25_14-44-47_2.wav,throat_clear,12,Mild cold or allergy symptoms
+data/throat_clear/012_2026-09-25_14-44-47_3.wav,throat_clear,12,Mild cold or allergy symptoms
+data/speech/012_2026-09-25_14-44-47_1.wav,speech,12,Mild cold or allergy symptoms
+data/speech/012_2026-09-25_14-44-47_2.wav,speech,12,Mild cold or allergy symptoms
+data/speech/012_2026-09-25_14-44-47_3.wav,speech,12,Mild cold or allergy symptoms
+data/cough/013_2026-09-29_15-10-57_1.wav,cough,13,No symptoms
+data/cough/013_2026-09-29_15-10-57_2.wav,cough,13,No symptoms
+data/cough/013_2026-09-29_15-10-57_3.wav,cough,13,No symptoms
+data/throat_clear/013_2026-09-29_15-10-57_1.wav,throat_clear,13,No symptoms
+data/throat_clear/013_2026-09-29_15-10-57_2.wav,throat_clear,13,No symptoms
+data/throat_clear/013_2026-09-29_15-10-57_3.wav,throat_clear,13,No symptoms
+data/speech/013_2026-09-29_15-10-57_1.wav,speech,13,No symptoms
+data/speech/013_2026-09-29_15-10-57_2.wav,speech,13,No symptoms
+data/speech/013_2026-09-29_15-10-57_3.wav,speech,13,No symptoms
+data/cough/014_2026-09-29_20-19-27_1.wav,cough,14,No symptoms
+data/cough/014_2026-09-29_20-19-27_2.wav,cough,14,No symptoms
+data/cough/014_2026-09-29_20-19-27_3.wav,cough,14,No symptoms
+data/throat_clear/014_2026-09-29_20-19-27_1.wav,throat_clear,14,No symptoms
+data/throat_clear/014_2026-09-29_20-19-27_2.wav,throat_clear,14,No symptoms
+data/throat_clear/014_2026-09-29_20-19-27_3.wav,throat_clear,14,No symptoms
+data/speech/014_2026-09-29_20-19-27_1.wav,speech,14,No symptoms
+data/speech/014_2026-09-29_20-19-27_2.wav,speech,14,No symptoms
+data/speech/014_2026-09-29_20-19-27_3.wav,speech,14,No symptoms
+data/cough/015_2026-10-18_13-43-11_1.wav,cough,15,Mild cold or allergy symptoms
+data/cough/015_2026-10-18_13-43-11_2.wav,cough,15,Mild cold or allergy symptoms
+data/cough/015_2026-10-18_13-43-11_3.wav,cough,15,Mild cold or allergy symptoms
+data/throat_clear/015_2026-10-18_13-43-11_1.wav,throat_clear,15,Mild cold or allergy symptoms
+data/throat_clear/015_2026-10-18_13-43-11_2.wav,throat_clear,15,Mild cold or allergy symptoms
+data/throat_clear/015_2026-10-18_13-43-11_3.wav,throat_clear,15,Mild cold or allergy symptoms
+data/speech/015_2026-10-18_13-43-11_1.wav,speech,15,Mild cold or allergy symptoms
+data/speech/015_2026-10-18_13-43-11_2.wav,speech,15,Mild cold or allergy symptoms
+data/speech/015_2026-10-18_13-43-11_3.wav,speech,15,Mild cold or allergy symptoms
+data/cough/016_2026-10-18_14-48-48_1.wav,cough,16,Mild cold or allergy symptoms
+data/cough/016_2026-10-18_14-48-48_2.wav,cough,16,Mild cold or allergy symptoms
+data/cough/016_2026-10-18_14-48-48_3.wav,cough,16,Mild cold or allergy symptoms
+data/throat_clear/016_2026-10-18_14-48-48_1.wav,throat_clear,16,Mild cold or allergy symptoms
+data/throat_clear/016_2026-10-18_14-48-48_2.wav,throat_clear,16,Mild cold or allergy symptoms
+data/throat_clear/016_2026-10-18_14-48-48_3.wav,throat_clear,16,Mild cold or allergy symptoms
+data/speech/016_2026-10-18_14-48-48_1.wav,speech,16,Mild cold or allergy symptoms
+data/speech/016_2026-10-18_14-48-48_2.wav,speech,16,Mild cold or allergy symptoms
+data/speech/016_2026-10-18_14-48-48_3.wav,speech,16,Mild cold or allergy symptoms
+data/cough/017_2026-10-19_03-15-20_1.wav,cough,17,No symptoms
+data/cough/017_2026-10-19_03-15-20_2.wav,cough,17,No symptoms
+data/cough/017_2026-10-19_03-15-20_3.wav,cough,17,No symptoms
+data/throat_clear/017_2026-10-19_03-15-20_1.wav,throat_clear,17,No symptoms
+data/throat_clear/017_2026-10-19_03-15-20_2.wav,throat_clear,17,No symptoms
+data/throat_clear/017_2026-10-19_03-15-20_3.wav,throat_clear,17,No symptoms
+data/speech/017_2026-10-19_03-15-20_1.wav,speech,17,No symptoms
+data/speech/017_2026-10-19_03-15-20_2.wav,speech,17,No symptoms
+data/speech/017_2026-10-19_03-15-20_3.wav,speech,17,No symptoms
+data/cough/018_2026-10-19_03-16-13_1.wav,cough,18,No symptoms
+data/cough/018_2026-10-19_03-16-13_2.wav,cough,18,No symptoms
+data/cough/018_2026-10-19_03-16-13_3.wav,cough,18,No symptoms
+data/throat_clear/018_2026-10-19_03-16-13_1.wav,throat_clear,18,No symptoms
+data/throat_clear/018_2026-10-19_03-16-13_2.wav,throat_clear,18,No symptoms
+data/throat_clear/018_2026-10-19_03-16-13_3.wav,throat_clear,18,No symptoms
+data/speech/018_2026-10-19_03-16-13_1.wav,speech,18,No symptoms
+data/speech/018_2026-10-19_03-16-13_2.wav,speech,18,No symptoms
+data/speech/018_2026-10-19_03-16-13_3.wav,speech,18,No symptoms
+data/cough/019_2026-10-23_01-57-48_1.wav,cough,19,No symptoms
+data/cough/019_2026-10-23_01-57-48_2.wav,cough,19,No symptoms
+data/cough/019_2026-10-23_01-57-48_3.wav,cough,19,No symptoms
+data/throat_clear/019_2026-10-23_01-57-48_1.wav,throat_clear,19,No symptoms
+data/throat_clear/019_2026-10-23_01-57-48_2.wav,throat_clear,19,No symptoms
+data/throat_clear/019_2026-10-23_01-57-48_3.wav,throat_clear,19,No symptoms
+data/speech/019_2026-10-23_01-57-48_1.wav,speech,19,No symptoms
+data/speech/019_2026-10-23_01-57-48_2.wav,speech,19,No symptoms
+data/speech/019_2026-10-23_01-57-48_3.wav,speech,19,No symptoms
+data/cough/020_2026-10-25_19-30-36_1.wav,cough,20,Mild cold or allergy symptoms
+data/cough/020_2026-10-25_19-30-36_2.wav,cough,20,Mild cold or allergy symptoms
+data/cough/020_2026-10-25_19-30-36_3.wav,cough,20,Mild cold or allergy symptoms
+data/throat_clear/020_2026-10-25_19-30-36_1.wav,throat_clear,20,Mild cold or allergy symptoms
+data/throat_clear/020_2026-10-25_19-30-36_2.wav,throat_clear,20,Mild cold or allergy symptoms
+data/throat_clear/020_2026-10-25_19-30-36_3.wav,throat_clear,20,Mild cold or allergy symptoms
+data/speech/020_2026-10-25_19-30-36_1.wav,speech,20,Mild cold or allergy symptoms
+data/speech/020_2026-10-25_19-30-36_2.wav,speech,20,Mild cold or allergy symptoms
+data/speech/020_2026-10-25_19-30-36_3.wav,speech,20,Mild cold or allergy symptoms
+data/cough/021_2026-10-27_02-47-12_1.wav,cough,21,No symptoms
+data/cough/021_2026-10-27_02-47-12_2.wav,cough,21,No symptoms
+data/cough/021_2026-10-27_02-47-12_3.wav,cough,21,No symptoms
+data/throat_clear/021_2026-10-27_02-47-12_1.wav,throat_clear,21,No symptoms
+data/throat_clear/021_2026-10-27_02-47-12_2.wav,throat_clear,21,No symptoms
+data/throat_clear/021_2026-10-27_02-47-12_3.wav,throat_clear,21,No symptoms
+data/speech/021_2026-10-27_02-47-12_1.wav,speech,21,No symptoms
+data/speech/021_2026-10-27_02-47-12_2.wav,speech,21,No symptoms
+data/speech/021_2026-10-27_02-47-12_3.wav,speech,21,No symptoms
+data/cough/022_2026-10-27_02-48-57_1.wav,cough,22,No symptoms
+data/cough/022_2026-10-27_02-48-57_2.wav,cough,22,No symptoms
+data/cough/022_2026-10-27_02-48-57_3.wav,cough,22,No symptoms
+data/throat_clear/022_2026-10-27_02-48-57_1.wav,throat_clear,22,No symptoms
+data/throat_clear/022_2026-10-27_02-48-57_2.wav,throat_clear,22,No symptoms
+data/throat_clear/022_2026-10-27_02-48-57_3.wav,throat_clear,22,No symptoms
+data/speech/022_2026-10-27_02-48-57_1.wav,speech,22,No symptoms
+data/speech/022_2026-10-27_02-48-57_2.wav,speech,22,No symptoms
+data/speech/022_2026-10-27_02-48-57_3.wav,speech,22,No symptoms
+data/cough/023_2026-10-27_13-57-49_1.wav,cough,23,No symptoms
+data/cough/023_2026-10-27_13-57-49_2.wav,cough,23,No symptoms
+data/cough/023_2026-10-27_13-57-49_3.wav,cough,23,No symptoms
+data/throat_clear/023_2026-10-27_13-57-49_1.wav,throat_clear,23,No symptoms
+data/throat_clear/023_2026-10-27_13-57-49_2.wav,throat_clear,23,No symptoms
+data/throat_clear/023_2026-10-27_13-57-49_3.wav,throat_clear,23,No symptoms
+data/speech/023_2026-10-27_13-57-49_1.wav,speech,23,No symptoms
+data/speech/023_2026-10-27_13-57-49_2.wav,speech,23,No symptoms
+data/speech/023_2026-10-27_13-57-49_3.wav,speech,23,No symptoms
+data/cough/024_2026-10-27_22-10-06_1.wav,cough,24,Mild cold or allergy symptoms
+data/cough/024_2026-10-27_22-10-06_2.wav,cough,24,Mild cold or allergy symptoms
+data/cough/024_2026-10-27_22-10-06_3.wav,cough,24,Mild cold or allergy symptoms
+data/throat_clear/024_2026-10-27_22-10-06_1.wav,throat_clear,24,Mild cold or allergy symptoms
+data/throat_clear/024_2026-10-27_22-10-06_2.wav,throat_clear,24,Mild cold or allergy symptoms
+data/throat_clear/024_2026-10-27_22-10-06_3.wav,throat_clear,24,Mild cold or allergy symptoms
+data/speech/024_2026-10-27_22-10-06_1.wav,speech,24,Mild cold or allergy symptoms
+data/speech/024_2026-10-27_22-10-06_2.wav,speech,24,Mild cold or allergy symptoms
+data/speech/024_2026-10-27_22-10-06_3.wav,speech,24,Mild cold or allergy symptoms
+data/cough/025_2026-10-28_00-15-40_1.wav,cough,25,No symptoms
+data/cough/025_2026-10-28_00-15-40_2.wav,cough,25,No symptoms
+data/cough/025_2026-10-28_00-15-40_3.wav,cough,25,No symptoms
+data/throat_clear/025_2026-10-28_00-15-40_1.wav,throat_clear,25,No symptoms
+data/throat_clear/025_2026-10-28_00-15-40_2.wav,throat_clear,25,No symptoms
+data/throat_clear/025_2026-10-28_00-15-40_3.wav,throat_clear,25,No symptoms
+data/speech/025_2026-10-28_00-15-40_1.wav,speech,25,No symptoms
+data/speech/025_2026-10-28_00-15-40_2.wav,speech,25,No symptoms
+data/speech/025_2026-10-28_00-15-40_3.wav,speech,25,No symptoms
+data/cough/026_2026-10-28_00-23-21_1.wav,cough,26,No symptoms
+data/cough/026_2026-10-28_00-23-21_2.wav,cough,26,No symptoms
+data/cough/026_2026-10-28_00-23-21_3.wav,cough,26,No symptoms
+data/throat_clear/026_2026-10-28_00-23-21_1.wav,throat_clear,26,No symptoms
+data/throat_clear/026_2026-10-28_00-23-21_2.wav,throat_clear,26,No symptoms
+data/throat_clear/026_2026-10-28_00-23-21_3.wav,throat_clear,26,No symptoms
+data/speech/026_2026-10-28_00-23-21_1.wav,speech,26,No symptoms
+data/speech/026_2026-10-28_00-23-21_2.wav,speech,26,No symptoms
+data/speech/026_2026-10-28_00-23-21_3.wav,speech,26,No symptoms
+data/cough/027_2026-10-28_00-24-14_1.wav,cough,27,No symptoms
+data/cough/027_2026-10-28_00-24-14_2.wav,cough,27,No symptoms
+data/cough/027_2026-10-28_00-24-14_3.wav,cough,27,No symptoms
+data/throat_clear/027_2026-10-28_00-24-14_1.wav,throat_clear,27,No symptoms
+data/throat_clear/027_2026-10-28_00-24-14_2.wav,throat_clear,27,No symptoms
+data/throat_clear/027_2026-10-28_00-24-14_3.wav,throat_clear,27,No symptoms
+data/speech/027_2026-10-28_00-24-14_1.wav,speech,27,No symptoms
+data/speech/027_2026-10-28_00-24-14_2.wav,speech,27,No symptoms
+data/speech/027_2026-10-28_00-24-14_3.wav,speech,27,No symptoms
+data/cough/028_2026-10-28_15-09-10_1.wav,cough,28,No symptoms
+data/cough/028_2026-10-28_15-09-10_2.wav,cough,28,No symptoms
+data/cough/028_2026-10-28_15-09-10_3.wav,cough,28,No symptoms
+data/throat_clear/028_2026-10-28_15-09-10_1.wav,throat_clear,28,No symptoms
+data/throat_clear/028_2026-10-28_15-09-10_2.wav,throat_clear,28,No symptoms
+data/throat_clear/028_2026-10-28_15-09-10_3.wav,throat_clear,28,No symptoms
+data/speech/028_2026-10-28_15-09-10_1.wav,speech,28,No symptoms
+data/speech/028_2026-10-28_15-09-10_2.wav,speech,28,No symptoms
+data/speech/028_2026-10-28_15-09-10_3.wav,speech,28,No symptoms
+data/cough/029_2026-10-28_16-55-24_1.wav,cough,29,No symptoms
+data/cough/029_2026-10-28_16-55-24_2.wav,cough,29,No symptoms
+data/cough/029_2026-10-28_16-55-24_3.wav,cough,29,No symptoms
+data/throat_clear/029_2026-10-28_16-55-24_1.wav,throat_clear,29,No symptoms
+data/throat_clear/029_2026-10-28_16-55-24_2.wav,throat_clear,29,No symptoms
+data/throat_clear/029_2026-10-28_16-55-24_3.wav,throat_clear,29,No symptoms
+data/speech/029_2026-10-28_16-55-24_1.wav,speech,29,No symptoms
+data/speech/029_2026-10-28_16-55-24_2.wav,speech,29,No symptoms
+data/speech/029_2026-10-28_16-55-24_3.wav,speech,29,No symptoms
+data/cough/030_2026-10-29_13-47-42_1.wav,cough,30,No symptoms
+data/cough/030_2026-10-29_13-47-42_2.wav,cough,30,No symptoms
+data/cough/030_2026-10-29_13-47-42_3.wav,cough,30,No symptoms
+data/throat_clear/030_2026-10-29_13-47-42_1.wav,throat_clear,30,No symptoms
+data/throat_clear/030_2026-10-29_13-47-42_2.wav,throat_clear,30,No symptoms
+data/throat_clear/030_2026-10-29_13-47-42_3.wav,throat_clear,30,No symptoms
+data/speech/030_2026-10-29_13-47-42_1.wav,speech,30,No symptoms
+data/speech/030_2026-10-29_13-47-42_2.wav,speech,30,No symptoms
+data/speech/030_2026-10-29_13-47-42_3.wav,speech,30,No symptoms
+data/cough/031_2026-10-29_19-05-02_1.wav,cough,31,Mild cold or allergy symptoms
+data/cough/031_2026-10-29_19-05-02_2.wav,cough,31,Mild cold or allergy symptoms
+data/cough/031_2026-10-29_19-05-02_3.wav,cough,31,Mild cold or allergy symptoms
+data/throat_clear/031_2026-10-29_19-05-02_1.wav,throat_clear,31,Mild cold or allergy symptoms
+data/throat_clear/031_2026-10-29_19-05-02_2.wav,throat_clear,31,Mild cold or allergy symptoms
+data/throat_clear/031_2026-10-29_19-05-02_3.wav,throat_clear,31,Mild cold or allergy symptoms
+data/speech/031_2026-10-29_19-05-02_1.wav,speech,31,Mild cold or allergy symptoms
+data/speech/031_2026-10-29_19-05-02_2.wav,speech,31,Mild cold or allergy symptoms
+data/speech/031_2026-10-29_19-05-02_3.wav,speech,31,Mild cold or allergy symptoms
+data/cough/032_2026-10-29_19-06-36_1.wav,cough,32,Mild cold or allergy symptoms
+data/cough/032_2026-10-29_19-06-36_2.wav,cough,32,Mild cold or allergy symptoms
+data/cough/032_2026-10-29_19-06-36_3.wav,cough,32,Mild cold or allergy symptoms
+data/throat_clear/032_2026-10-29_19-06-36_1.wav,throat_clear,32,Mild cold or allergy symptoms
+data/throat_clear/032_2026-10-29_19-06-36_2.wav,throat_clear,32,Mild cold or allergy symptoms
+data/throat_clear/032_2026-10-29_19-06-36_3.wav,throat_clear,32,Mild cold or allergy symptoms
+data/speech/032_2026-10-29_19-06-36_1.wav,speech,32,Mild cold or allergy symptoms
+data/speech/032_2026-10-29_19-06-36_2.wav,speech,32,Mild cold or allergy symptoms
+data/speech/032_2026-10-29_19-06-36_3.wav,speech,32,Mild cold or allergy symptoms
+data/cough/033_2026-10-30_22-15-41_1.wav,cough,33,No symptoms
+data/cough/033_2026-10-30_22-15-41_2.wav,cough,33,No symptoms
+data/cough/033_2026-10-30_22-15-41_3.wav,cough,33,No symptoms
+data/throat_clear/033_2026-10-30_22-15-41_1.wav,throat_clear,33,No symptoms
+data/throat_clear/033_2026-10-30_22-15-41_2.wav,throat_clear,33,No symptoms
+data/throat_clear/033_2026-10-30_22-15-41_3.wav,throat_clear,33,No symptoms
+data/speech/033_2026-10-30_22-15-41_1.wav,speech,33,No symptoms
+data/speech/033_2026-10-30_22-15-41_2.wav,speech,33,No symptoms
+data/speech/033_2026-10-30_22-15-41_3.wav,speech,33,No symptoms
+data/cough/034_2026-11-02_14-37-23_1.wav,cough,34,No symptoms
+data/cough/034_2026-11-02_14-37-23_2.wav,cough,34,No symptoms
+data/cough/034_2026-11-02_14-37-23_3.wav,cough,34,No symptoms
+data/throat_clear/034_2026-11-02_14-37-23_1.wav,throat_clear,34,No symptoms
+data/throat_clear/034_2026-11-02_14-37-23_2.wav,throat_clear,34,No symptoms
+data/throat_clear/034_2026-11-02_14-37-23_3.wav,throat_clear,34,No symptoms
+data/speech/034_2026-11-02_14-37-23_1.wav,speech,34,No symptoms
+data/speech/034_2026-11-02_14-37-23_2.wav,speech,34,No symptoms
+data/speech/034_2026-11-02_14-37-23_3.wav,speech,34,No symptoms
+data/cough/035_2026-11-02_15-27-15_1.wav,cough,35,No symptoms
+data/cough/035_2026-11-02_15-27-15_2.wav,cough,35,No symptoms
+data/cough/035_2026-11-02_15-27-15_3.wav,cough,35,No symptoms
+data/throat_clear/035_2026-11-02_15-27-15_1.wav,throat_clear,35,No symptoms
+data/throat_clear/035_2026-11-02_15-27-15_2.wav,throat_clear,35,No symptoms
+data/throat_clear/035_2026-11-02_15-27-15_3.wav,throat_clear,35,No symptoms
+data/speech/035_2026-11-02_15-27-15_1.wav,speech,35,No symptoms
+data/speech/035_2026-11-02_15-27-15_2.wav,speech,35,No symptoms
+data/speech/035_2026-11-02_15-27-15_3.wav,speech,35,No symptoms
+data/cough/036_2026-11-04_02-07-34_1.wav,cough,36,No symptoms
+data/cough/036_2026-11-04_02-07-34_2.wav,cough,36,No symptoms
+data/cough/036_2026-11-04_02-07-34_3.wav,cough,36,No symptoms
+data/throat_clear/036_2026-11-04_02-07-34_1.wav,throat_clear,36,No symptoms
+data/throat_clear/036_2026-11-04_02-07-34_2.wav,throat_clear,36,No symptoms
+data/throat_clear/036_2026-11-04_02-07-34_3.wav,throat_clear,36,No symptoms
+data/speech/036_2026-11-04_02-07-34_1.wav,speech,36,No symptoms
+data/speech/036_2026-11-04_02-07-34_2.wav,speech,36,No symptoms
+data/speech/036_2026-11-04_02-07-34_3.wav,speech,36,No symptoms
+data/cough/037_2026-11-05_13-28-10_1.wav,cough,37,No symptoms
+data/cough/037_2026-11-05_13-28-10_2.wav,cough,37,No symptoms
+data/cough/037_2026-11-05_13-28-10_3.wav,cough,37,No symptoms
+data/throat_clear/037_2026-11-05_13-28-10_1.wav,throat_clear,37,No symptoms
+data/throat_clear/037_2026-11-05_13-28-10_2.wav,throat_clear,37,No symptoms
+data/throat_clear/037_2026-11-05_13-28-10_3.wav,throat_clear,37,No symptoms
+data/speech/037_2026-11-05_13-28-10_1.wav,speech,37,No symptoms
+data/speech/037_2026-11-05_13-28-10_2.wav,speech,37,No symptoms
+data/speech/037_2026-11-05_13-28-10_3.wav,speech,37,No symptoms
+data/cough/038_2026-11-06_06-09-15_1.wav,cough,38,No symptoms
+data/cough/038_2026-11-06_06-09-15_2.wav,cough,38,No symptoms
+data/cough/038_2026-11-06_06-09-15_3.wav,cough,38,No symptoms
+data/throat_clear/038_2026-11-06_06-09-15_1.wav,throat_clear,38,No symptoms
+data/throat_clear/038_2026-11-06_06-09-15_2.wav,throat_clear,38,No symptoms
+data/throat_clear/038_2026-11-06_06-09-15_3.wav,throat_clear,38,No symptoms
+data/speech/038_2026-11-06_06-09-15_1.wav,speech,38,No symptoms
+data/speech/038_2026-11-06_06-09-15_2.wav,speech,38,No symptoms
+data/speech/038_2026-11-06_06-09-15_3.wav,speech,38,No symptoms
+data/cough/039_2026-11-07_00-22-00_1.wav,cough,39,No symptoms
+data/cough/039_2026-11-07_00-22-00_2.wav,cough,39,No symptoms
+data/cough/039_2026-11-07_00-22-00_3.wav,cough,39,No symptoms
+data/throat_clear/039_2026-11-07_00-22-00_1.wav,throat_clear,39,No symptoms
+data/throat_clear/039_2026-11-07_00-22-00_2.wav,throat_clear,39,No symptoms
+data/throat_clear/039_2026-11-07_00-22-00_3.wav,throat_clear,39,No symptoms
+data/speech/039_2026-11-07_00-22-00_1.wav,speech,39,No symptoms
+data/speech/039_2026-11-07_00-22-00_2.wav,speech,39,No symptoms
+data/speech/039_2026-11-07_00-22-00_3.wav,speech,39,No symptoms
+data/cough/040_2026-11-07_00-22-41_1.wav,cough,40,No symptoms
+data/cough/040_2026-11-07_00-22-41_2.wav,cough,40,No symptoms
+data/cough/040_2026-11-07_00-22-41_3.wav,cough,40,No symptoms
+data/throat_clear/040_2026-11-07_00-22-41_1.wav,throat_clear,40,No symptoms
+data/throat_clear/040_2026-11-07_00-22-41_2.wav,throat_clear,40,No symptoms
+data/throat_clear/040_2026-11-07_00-22-41_3.wav,throat_clear,40,No symptoms
+data/speech/040_2026-11-07_00-22-41_1.wav,speech,40,No symptoms
+data/speech/040_2026-11-07_00-22-41_2.wav,speech,40,No symptoms
+data/speech/040_2026-11-07_00-22-41_3.wav,speech,40,No symptoms
+data/cough/041_2026-11-07_00-23-21_1.wav,cough,41,No symptoms
+data/cough/041_2026-11-07_00-23-21_2.wav,cough,41,No symptoms
+data/cough/041_2026-11-07_00-23-21_3.wav,cough,41,No symptoms
+data/throat_clear/041_2026-11-07_00-23-21_1.wav,throat_clear,41,No symptoms
+data/throat_clear/041_2026-11-07_00-23-21_2.wav,throat_clear,41,No symptoms
+data/throat_clear/041_2026-11-07_00-23-21_3.wav,throat_clear,41,No symptoms
+data/speech/041_2026-11-07_00-23-21_1.wav,speech,41,No symptoms
+data/speech/041_2026-11-07_00-23-21_2.wav,speech,41,No symptoms
+data/speech/041_2026-11-07_00-23-21_3.wav,speech,41,No symptoms
+data/cough/042_2026-11-07_00-24-12_1.wav,cough,42,No symptoms
+data/cough/042_2026-11-07_00-24-12_2.wav,cough,42,No symptoms
+data/cough/042_2026-11-07_00-24-12_3.wav,cough,42,No symptoms
+data/throat_clear/042_2026-11-07_00-24-12_1.wav,throat_clear,42,No symptoms
+data/throat_clear/042_2026-11-07_00-24-12_2.wav,throat_clear,42,No symptoms
+data/throat_clear/042_2026-11-07_00-24-12_3.wav,throat_clear,42,No symptoms
+data/speech/042_2026-11-07_00-24-12_1.wav,speech,42,No symptoms
+data/speech/042_2026-11-07_00-24-12_2.wav,speech,42,No symptoms
+data/speech/042_2026-11-07_00-24-12_3.wav,speech,42,No symptoms
+data/cough/043_2026-11-07_00-24-56_1.wav,cough,43,No symptoms
+data/cough/043_2026-11-07_00-24-56_2.wav,cough,43,No symptoms
+data/cough/043_2026-11-07_00-24-56_3.wav,cough,43,No symptoms
+data/throat_clear/043_2026-11-07_00-24-56_1.wav,throat_clear,43,No symptoms
+data/throat_clear/043_2026-11-07_00-24-56_2.wav,throat_clear,43,No symptoms
+data/throat_clear/043_2026-11-07_00-24-56_3.wav,throat_clear,43,No symptoms
+data/speech/043_2026-11-07_00-24-56_1.wav,speech,43,No symptoms
+data/speech/043_2026-11-07_00-24-56_2.wav,speech,43,No symptoms
+data/speech/043_2026-11-07_00-24-56_3.wav,speech,43,No symptoms
+data/cough/044_2026-11-07_17-37-30_1.wav,cough,44,No symptoms
+data/cough/044_2026-11-07_17-37-30_2.wav,cough,44,No symptoms
+data/cough/044_2026-11-07_17-37-30_3.wav,cough,44,No symptoms
+data/throat_clear/044_2026-11-07_17-37-30_1.wav,throat_clear,44,No symptoms
+data/throat_clear/044_2026-11-07_17-37-30_2.wav,throat_clear,44,No symptoms
+data/throat_clear/044_2026-11-07_17-37-30_3.wav,throat_clear,44,No symptoms
+data/speech/044_2026-11-07_17-37-30_1.wav,speech,44,No symptoms
+data/speech/044_2026-11-07_17-37-30_2.wav,speech,44,No symptoms
+data/speech/044_2026-11-07_17-37-30_3.wav,speech,44,No symptoms
+data/cough/045_2026-11-07_17-40-00_1.wav,cough,45,No symptoms
+data/cough/045_2026-11-07_17-40-00_2.wav,cough,45,No symptoms
+data/cough/045_2026-11-07_17-40-00_3.wav,cough,45,No symptoms
+data/throat_clear/045_2026-11-07_17-40-00_1.wav,throat_clear,45,No symptoms
+data/throat_clear/045_2026-11-07_17-40-00_2.wav,throat_clear,45,No symptoms
+data/throat_clear/045_2026-11-07_17-40-00_3.wav,throat_clear,45,No symptoms
+data/speech/045_2026-11-07_17-40-00_1.wav,speech,45,No symptoms
+data/speech/045_2026-11-07_17-40-00_2.wav,speech,45,No symptoms
+data/speech/045_2026-11-07_17-40-00_3.wav,speech,45,No symptoms
+data/cough/046_2026-11-07_20-07-09_1.wav,cough,46,No symptoms
+data/cough/046_2026-11-07_20-07-09_2.wav,cough,46,No symptoms
+data/cough/046_2026-11-07_20-07-09_3.wav,cough,46,No symptoms
+data/throat_clear/046_2026-11-07_20-07-09_1.wav,throat_clear,46,No symptoms
+data/throat_clear/046_2026-11-07_20-07-09_2.wav,throat_clear,46,No symptoms
+data/throat_clear/046_2026-11-07_20-07-09_3.wav,throat_clear,46,No symptoms
+data/speech/046_2026-11-07_20-07-09_1.wav,speech,46,No symptoms
+data/speech/046_2026-11-07_20-07-09_2.wav,speech,46,No symptoms
+data/speech/046_2026-11-07_20-07-09_3.wav,speech,46,No symptoms
+data/cough/047_2026-11-07_20-08-08_1.wav,cough,47,No symptoms
+data/cough/047_2026-11-07_20-08-08_2.wav,cough,47,No symptoms
+data/cough/047_2026-11-07_20-08-08_3.wav,cough,47,No symptoms
+data/throat_clear/047_2026-11-07_20-08-08_1.wav,throat_clear,47,No symptoms
+data/throat_clear/047_2026-11-07_20-08-08_2.wav,throat_clear,47,No symptoms
+data/throat_clear/047_2026-11-07_20-08-08_3.wav,throat_clear,47,No symptoms
+data/speech/047_2026-11-07_20-08-08_1.wav,speech,47,No symptoms
+data/speech/047_2026-11-07_20-08-08_2.wav,speech,47,No symptoms
+data/speech/047_2026-11-07_20-08-08_3.wav,speech,47,No symptoms
+data/cough/048_2026-11-07_20-08-48_1.wav,cough,48,No symptoms
+data/cough/048_2026-11-07_20-08-48_2.wav,cough,48,No symptoms
+data/cough/048_2026-11-07_20-08-48_3.wav,cough,48,No symptoms
+data/throat_clear/048_2026-11-07_20-08-48_1.wav,throat_clear,48,No symptoms
+data/throat_clear/048_2026-11-07_20-08-48_2.wav,throat_clear,48,No symptoms
+data/throat_clear/048_2026-11-07_20-08-48_3.wav,throat_clear,48,No symptoms
+data/speech/048_2026-11-07_20-08-48_1.wav,speech,48,No symptoms
+data/speech/048_2026-11-07_20-08-48_2.wav,speech,48,No symptoms
+data/speech/048_2026-11-07_20-08-48_3.wav,speech,48,No symptoms
+data/cough/049_2026-11-07_20-09-40_1.wav,cough,49,No symptoms
+data/cough/049_2026-11-07_20-09-40_2.wav,cough,49,No symptoms
+data/cough/049_2026-11-07_20-09-40_3.wav,cough,49,No symptoms
+data/throat_clear/049_2026-11-07_20-09-40_1.wav,throat_clear,49,No symptoms
+data/throat_clear/049_2026-11-07_20-09-40_2.wav,throat_clear,49,No symptoms
+data/throat_clear/049_2026-11-07_20-09-40_3.wav,throat_clear,49,No symptoms
+data/speech/049_2026-11-07_20-09-40_1.wav,speech,49,No symptoms
+data/speech/049_2026-11-07_20-09-40_2.wav,speech,49,No symptoms
+data/speech/049_2026-11-07_20-09-40_3.wav,speech,49,No symptoms
+data/cough/050_2026-11-07_20-11-15_1.wav,cough,50,No symptoms
+data/cough/050_2026-11-07_20-11-15_2.wav,cough,50,No symptoms
+data/cough/050_2026-11-07_20-11-15_3.wav,cough,50,No symptoms
+data/throat_clear/050_2026-11-07_20-11-15_1.wav,throat_clear,50,No symptoms
+data/throat_clear/050_2026-11-07_20-11-15_2.wav,throat_clear,50,No symptoms
+data/throat_clear/050_2026-11-07_20-11-15_3.wav,throat_clear,50,No symptoms
+data/speech/050_2026-11-07_20-11-15_1.wav,speech,50,No symptoms
+data/speech/050_2026-11-07_20-11-15_2.wav,speech,50,No symptoms
+data/speech/050_2026-11-07_20-11-15_3.wav,speech,50,No symptoms
+data/cough/051_2026-11-07_23-10-04_1.wav,cough,51,Mild cold or allergy symptoms
+data/cough/051_2026-11-07_23-10-04_2.wav,cough,51,Mild cold or allergy symptoms
+data/cough/051_2026-11-07_23-10-04_3.wav,cough,51,Mild cold or allergy symptoms
+data/throat_clear/051_2026-11-07_23-10-04_1.wav,throat_clear,51,Mild cold or allergy symptoms
+data/throat_clear/051_2026-11-07_23-10-04_2.wav,throat_clear,51,Mild cold or allergy symptoms
+data/throat_clear/051_2026-11-07_23-10-04_3.wav,throat_clear,51,Mild cold or allergy symptoms
+data/speech/051_2026-11-07_23-10-04_1.wav,speech,51,Mild cold or allergy symptoms
+data/speech/051_2026-11-07_23-10-04_2.wav,speech,51,Mild cold or allergy symptoms
+data/speech/051_2026-11-07_23-10-04_3.wav,speech,51,Mild cold or allergy symptoms
+data/cough/052_2026-11-07_23-11-43_1.wav,cough,52,Mild cold or allergy symptoms
+data/cough/052_2026-11-07_23-11-43_2.wav,cough,52,Mild cold or allergy symptoms
+data/cough/052_2026-11-07_23-11-43_3.wav,cough,52,Mild cold or allergy symptoms
+data/throat_clear/052_2026-11-07_23-11-43_1.wav,throat_clear,52,Mild cold or allergy symptoms
+data/throat_clear/052_2026-11-07_23-11-43_2.wav,throat_clear,52,Mild cold or allergy symptoms
+data/throat_clear/052_2026-11-07_23-11-43_3.wav,throat_clear,52,Mild cold or allergy symptoms
+data/speech/052_2026-11-07_23-11-43_1.wav,speech,52,Mild cold or allergy symptoms
+data/speech/052_2026-11-07_23-11-43_2.wav,speech,52,Mild cold or allergy symptoms
+data/speech/052_2026-11-07_23-11-43_3.wav,speech,52,Mild cold or allergy symptoms
+data/cough/053_2026-11-07_23-13-02_1.wav,cough,53,Mild cold or allergy symptoms
+data/cough/053_2026-11-07_23-13-02_2.wav,cough,53,Mild cold or allergy symptoms
+data/cough/053_2026-11-07_23-13-02_3.wav,cough,53,Mild cold or allergy symptoms
+data/throat_clear/053_2026-11-07_23-13-02_1.wav,throat_clear,53,Mild cold or allergy symptoms
+data/throat_clear/053_2026-11-07_23-13-02_2.wav,throat_clear,53,Mild cold or allergy symptoms
+data/throat_clear/053_2026-11-07_23-13-02_3.wav,throat_clear,53,Mild cold or allergy symptoms
+data/speech/053_2026-11-07_23-13-02_1.wav,speech,53,Mild cold or allergy symptoms
+data/speech/053_2026-11-07_23-13-02_2.wav,speech,53,Mild cold or allergy symptoms
+data/speech/053_2026-11-07_23-13-02_3.wav,speech,53,Mild cold or allergy symptoms
+data/cough/054_2026-11-07_23-14-47_1.wav,cough,54,Mild cold or allergy symptoms
+data/cough/054_2026-11-07_23-14-47_2.wav,cough,54,Mild cold or allergy symptoms
+data/cough/054_2026-11-07_23-14-47_3.wav,cough,54,Mild cold or allergy symptoms
+data/throat_clear/054_2026-11-07_23-14-47_1.wav,throat_clear,54,Mild cold or allergy symptoms
+data/throat_clear/054_2026-11-07_23-14-47_2.wav,throat_clear,54,Mild cold or allergy symptoms
+data/throat_clear/054_2026-11-07_23-14-47_3.wav,throat_clear,54,Mild cold or allergy symptoms
+data/speech/054_2026-11-07_23-14-47_1.wav,speech,54,Mild cold or allergy symptoms
+data/speech/054_2026-11-07_23-14-47_2.wav,speech,54,Mild cold or allergy symptoms
+data/speech/054_2026-11-07_23-14-47_3.wav,speech,54,Mild cold or allergy symptoms
+data/cough/055_2026-11-07_23-15-34_1.wav,cough,55,Mild cold or allergy symptoms
+data/cough/055_2026-11-07_23-15-34_2.wav,cough,55,Mild cold or allergy symptoms
+data/cough/055_2026-11-07_23-15-34_3.wav,cough,55,Mild cold or allergy symptoms
+data/throat_clear/055_2026-11-07_23-15-34_1.wav,throat_clear,55,Mild cold or allergy symptoms
+data/throat_clear/055_2026-11-07_23-15-34_2.wav,throat_clear,55,Mild cold or allergy symptoms
+data/throat_clear/055_2026-11-07_23-15-34_3.wav,throat_clear,55,Mild cold or allergy symptoms
+data/speech/055_2026-11-07_23-15-34_1.wav,speech,55,Mild cold or allergy symptoms
+data/speech/055_2026-11-07_23-15-34_2.wav,speech,55,Mild cold or allergy symptoms
+data/speech/055_2026-11-07_23-15-34_3.wav,speech,55,Mild cold or allergy symptoms
+data/cough/056_2026-11-07_23-16-36_1.wav,cough,56,Mild cold or allergy symptoms
+data/cough/056_2026-11-07_23-16-36_2.wav,cough,56,Mild cold or allergy symptoms
+data/cough/056_2026-11-07_23-16-36_3.wav,cough,56,Mild cold or allergy symptoms
+data/throat_clear/056_2026-11-07_23-16-36_1.wav,throat_clear,56,Mild cold or allergy symptoms
+data/throat_clear/056_2026-11-07_23-16-36_2.wav,throat_clear,56,Mild cold or allergy symptoms
+data/throat_clear/056_2026-11-07_23-16-36_3.wav,throat_clear,56,Mild cold or allergy symptoms
+data/speech/056_2026-11-07_23-16-36_1.wav,speech,56,Mild cold or allergy symptoms
+data/speech/056_2026-11-07_23-16-36_2.wav,speech,56,Mild cold or allergy symptoms
+data/speech/056_2026-11-07_23-16-36_3.wav,speech,56,Mild cold or allergy symptoms
+data/cough/057_2026-11-07_23-17-48_1.wav,cough,57,Mild cold or allergy symptoms
+data/cough/057_2026-11-07_23-17-48_2.wav,cough,57,Mild cold or allergy symptoms
+data/cough/057_2026-11-07_23-17-48_3.wav,cough,57,Mild cold or allergy symptoms
+data/throat_clear/057_2026-11-07_23-17-48_1.wav,throat_clear,57,Mild cold or allergy symptoms
+data/throat_clear/057_2026-11-07_23-17-48_2.wav,throat_clear,57,Mild cold or allergy symptoms
+data/throat_clear/057_2026-11-07_23-17-48_3.wav,throat_clear,57,Mild cold or allergy symptoms
+data/speech/057_2026-11-07_23-17-48_1.wav,speech,57,Mild cold or allergy symptoms
+data/speech/057_2026-11-07_23-17-48_2.wav,speech,57,Mild cold or allergy symptoms
+data/speech/057_2026-11-07_23-17-48_3.wav,speech,57,Mild cold or allergy symptoms
+data/cough/058_2026-11-07_23-58-06_1.wav,cough,58,No symptoms
+data/cough/058_2026-11-07_23-58-06_2.wav,cough,58,No symptoms
+data/cough/058_2026-11-07_23-58-06_3.wav,cough,58,No symptoms
+data/throat_clear/058_2026-11-07_23-58-06_1.wav,throat_clear,58,No symptoms
+data/throat_clear/058_2026-11-07_23-58-06_2.wav,throat_clear,58,No symptoms
+data/throat_clear/058_2026-11-07_23-58-06_3.wav,throat_clear,58,No symptoms
+data/speech/058_2026-11-07_23-58-06_1.wav,speech,58,No symptoms
+data/speech/058_2026-11-07_23-58-06_2.wav,speech,58,No symptoms
+data/speech/058_2026-11-07_23-58-06_3.wav,speech,58,No symptoms
+data/cough/059_2026-11-08_00-07-04_1.wav,cough,59,No symptoms
+data/cough/059_2026-11-08_00-07-04_2.wav,cough,59,No symptoms
+data/cough/059_2026-11-08_00-07-04_3.wav,cough,59,No symptoms
+data/throat_clear/059_2026-11-08_00-07-04_1.wav,throat_clear,59,No symptoms
+data/throat_clear/059_2026-11-08_00-07-04_2.wav,throat_clear,59,No symptoms
+data/throat_clear/059_2026-11-08_00-07-04_3.wav,throat_clear,59,No symptoms
+data/speech/059_2026-11-08_00-07-04_1.wav,speech,59,No symptoms
+data/speech/059_2026-11-08_00-07-04_2.wav,speech,59,No symptoms
+data/speech/059_2026-11-08_00-07-04_3.wav,speech,59,No symptoms
+data/cough/060_2026-11-08_00-32-58_1.wav,cough,60,No symptoms
+data/cough/060_2026-11-08_00-32-58_2.wav,cough,60,No symptoms
+data/cough/060_2026-11-08_00-32-58_3.wav,cough,60,No symptoms
+data/throat_clear/060_2026-11-08_00-32-58_1.wav,throat_clear,60,No symptoms
+data/throat_clear/060_2026-11-08_00-32-58_2.wav,throat_clear,60,No symptoms
+data/throat_clear/060_2026-11-08_00-32-58_3.wav,throat_clear,60,No symptoms
+data/speech/060_2026-11-08_00-32-58_1.wav,speech,60,No symptoms
+data/speech/060_2026-11-08_00-32-58_2.wav,speech,60,No symptoms
+data/speech/060_2026-11-08_00-32-58_3.wav,speech,60,No symptoms
+data/cough/061_2026-11-08_03-00-30_1.wav,cough,61,No symptoms
+data/cough/061_2026-11-08_03-00-30_2.wav,cough,61,No symptoms
+data/cough/061_2026-11-08_03-00-30_3.wav,cough,61,No symptoms
+data/throat_clear/061_2026-11-08_03-00-30_1.wav,throat_clear,61,No symptoms
+data/throat_clear/061_2026-11-08_03-00-30_2.wav,throat_clear,61,No symptoms
+data/throat_clear/061_2026-11-08_03-00-30_3.wav,throat_clear,61,No symptoms
+data/speech/061_2026-11-08_03-00-30_1.wav,speech,61,No symptoms
+data/speech/061_2026-11-08_03-00-30_2.wav,speech,61,No symptoms
+data/speech/061_2026-11-08_03-00-30_3.wav,speech,61,No symptoms
+data/cough/062_2026-11-08_03-01-20_1.wav,cough,62,No symptoms
+data/cough/062_2026-11-08_03-01-20_2.wav,cough,62,No symptoms
+data/cough/062_2026-11-08_03-01-20_3.wav,cough,62,No symptoms
+data/throat_clear/062_2026-11-08_03-01-20_1.wav,throat_clear,62,No symptoms
+data/throat_clear/062_2026-11-08_03-01-20_2.wav,throat_clear,62,No symptoms
+data/throat_clear/062_2026-11-08_03-01-20_3.wav,throat_clear,62,No symptoms
+data/speech/062_2026-11-08_03-01-20_1.wav,speech,62,No symptoms
+data/speech/062_2026-11-08_03-01-20_2.wav,speech,62,No symptoms
+data/speech/062_2026-11-08_03-01-20_3.wav,speech,62,No symptoms
+data/cough/063_2026-11-08_03-02-30_1.wav,cough,63,No symptoms
+data/cough/063_2026-11-08_03-02-30_2.wav,cough,63,No symptoms
+data/cough/063_2026-11-08_03-02-30_3.wav,cough,63,No symptoms
+data/throat_clear/063_2026-11-08_03-02-30_1.wav,throat_clear,63,No symptoms
+data/throat_clear/063_2026-11-08_03-02-30_2.wav,throat_clear,63,No symptoms
+data/throat_clear/063_2026-11-08_03-02-30_3.wav,throat_clear,63,No symptoms
+data/speech/063_2026-11-08_03-02-30_1.wav,speech,63,No symptoms
+data/speech/063_2026-11-08_03-02-30_2.wav,speech,63,No symptoms
+data/speech/063_2026-11-08_03-02-30_3.wav,speech,63,No symptoms
+data/cough/064_2026-11-08_03-03-37_1.wav,cough,64,No symptoms
+data/cough/064_2026-11-08_03-03-37_2.wav,cough,64,No symptoms
+data/cough/064_2026-11-08_03-03-37_3.wav,cough,64,No symptoms
+data/throat_clear/064_2026-11-08_03-03-37_1.wav,throat_clear,64,No symptoms
+data/throat_clear/064_2026-11-08_03-03-37_2.wav,throat_clear,64,No symptoms
+data/throat_clear/064_2026-11-08_03-03-37_3.wav,throat_clear,64,No symptoms
+data/speech/064_2026-11-08_03-03-37_1.wav,speech,64,No symptoms
+data/speech/064_2026-11-08_03-03-37_2.wav,speech,64,No symptoms
+data/speech/064_2026-11-08_03-03-37_3.wav,speech,64,No symptoms
+data/cough/065_2026-11-08_03-04-23_1.wav,cough,65,No symptoms
+data/cough/065_2026-11-08_03-04-23_2.wav,cough,65,No symptoms
+data/cough/065_2026-11-08_03-04-23_3.wav,cough,65,No symptoms
+data/throat_clear/065_2026-11-08_03-04-23_1.wav,throat_clear,65,No symptoms
+data/throat_clear/065_2026-11-08_03-04-23_2.wav,throat_clear,65,No symptoms
+data/throat_clear/065_2026-11-08_03-04-23_3.wav,throat_clear,65,No symptoms
+data/speech/065_2026-11-08_03-04-23_1.wav,speech,65,No symptoms
+data/speech/065_2026-11-08_03-04-23_2.wav,speech,65,No symptoms
+data/speech/065_2026-11-08_03-04-23_3.wav,speech,65,No symptoms
+data/cough/066_2026-11-08_03-05-04_1.wav,cough,66,No symptoms
+data/cough/066_2026-11-08_03-05-04_2.wav,cough,66,No symptoms
+data/cough/066_2026-11-08_03-05-04_3.wav,cough,66,No symptoms
+data/throat_clear/066_2026-11-08_03-05-04_1.wav,throat_clear,66,No symptoms
+data/throat_clear/066_2026-11-08_03-05-04_2.wav,throat_clear,66,No symptoms
+data/throat_clear/066_2026-11-08_03-05-04_3.wav,throat_clear,66,No symptoms
+data/speech/066_2026-11-08_03-05-04_1.wav,speech,66,No symptoms
+data/speech/066_2026-11-08_03-05-04_2.wav,speech,66,No symptoms
+data/speech/066_2026-11-08_03-05-04_3.wav,speech,66,No symptoms
+data/cough/067_2026-11-08_06-00-21_1.wav,cough,67,No symptoms
+data/cough/067_2026-11-08_06-00-21_2.wav,cough,67,No symptoms
+data/cough/067_2026-11-08_06-00-21_3.wav,cough,67,No symptoms
+data/throat_clear/067_2026-11-08_06-00-21_1.wav,throat_clear,67,No symptoms
+data/throat_clear/067_2026-11-08_06-00-21_2.wav,throat_clear,67,No symptoms
+data/throat_clear/067_2026-11-08_06-00-21_3.wav,throat_clear,67,No symptoms
+data/speech/067_2026-11-08_06-00-21_1.wav,speech,67,No symptoms
+data/speech/067_2026-11-08_06-00-21_2.wav,speech,67,No symptoms
+data/speech/067_2026-11-08_06-00-21_3.wav,speech,67,No symptoms
+data/cough/068_2026-11-08_06-01-15_1.wav,cough,68,No symptoms
+data/cough/068_2026-11-08_06-01-15_2.wav,cough,68,No symptoms
+data/cough/068_2026-11-08_06-01-15_3.wav,cough,68,No symptoms
+data/throat_clear/068_2026-11-08_06-01-15_1.wav,throat_clear,68,No symptoms
+data/throat_clear/068_2026-11-08_06-01-15_2.wav,throat_clear,68,No symptoms
+data/throat_clear/068_2026-11-08_06-01-15_3.wav,throat_clear,68,No symptoms
+data/speech/068_2026-11-08_06-01-15_1.wav,speech,68,No symptoms
+data/speech/068_2026-11-08_06-01-15_2.wav,speech,68,No symptoms
+data/speech/068_2026-11-08_06-01-15_3.wav,speech,68,No symptoms
+data/cough/069_2026-11-08_06-08-57_1.wav,cough,69,No symptoms
+data/cough/069_2026-11-08_06-08-57_2.wav,cough,69,No symptoms
+data/cough/069_2026-11-08_06-08-57_3.wav,cough,69,No symptoms
+data/throat_clear/069_2026-11-08_06-08-57_1.wav,throat_clear,69,No symptoms
+data/throat_clear/069_2026-11-08_06-08-57_2.wav,throat_clear,69,No symptoms
+data/throat_clear/069_2026-11-08_06-08-57_3.wav,throat_clear,69,No symptoms
+data/speech/069_2026-11-08_06-08-57_1.wav,speech,69,No symptoms
+data/speech/069_2026-11-08_06-08-57_2.wav,speech,69,No symptoms
+data/speech/069_2026-11-08_06-08-57_3.wav,speech,69,No symptoms
+data/cough/070_2026-11-08_14-33-54_1.wav,cough,70,No symptoms
+data/cough/070_2026-11-08_14-33-54_2.wav,cough,70,No symptoms
+data/cough/070_2026-11-08_14-33-54_3.wav,cough,70,No symptoms
+data/throat_clear/070_2026-11-08_14-33-54_1.wav,throat_clear,70,No symptoms
+data/throat_clear/070_2026-11-08_14-33-54_2.wav,throat_clear,70,No symptoms
+data/throat_clear/070_2026-11-08_14-33-54_3.wav,throat_clear,70,No symptoms
+data/speech/070_2026-11-08_14-33-54_1.wav,speech,70,No symptoms
+data/speech/070_2026-11-08_14-33-54_2.wav,speech,70,No symptoms
+data/speech/070_2026-11-08_14-33-54_3.wav,speech,70,No symptoms
+data/cough/071_2026-11-08_18-58-09_1.wav,cough,71,No symptoms
+data/cough/071_2026-11-08_18-58-09_2.wav,cough,71,No symptoms
+data/cough/071_2026-11-08_18-58-09_3.wav,cough,71,No symptoms
+data/throat_clear/071_2026-11-08_18-58-09_1.wav,throat_clear,71,No symptoms
+data/throat_clear/071_2026-11-08_18-58-09_2.wav,throat_clear,71,No symptoms
+data/throat_clear/071_2026-11-08_18-58-09_3.wav,throat_clear,71,No symptoms
+data/speech/071_2026-11-08_18-58-09_1.wav,speech,71,No symptoms
+data/speech/071_2026-11-08_18-58-09_2.wav,speech,71,No symptoms
+data/speech/071_2026-11-08_18-58-09_3.wav,speech,71,No symptoms
+data/cough/072_2026-11-08_19-01-05_1.wav,cough,72,Prefer not to say
+data/cough/072_2026-11-08_19-01-05_2.wav,cough,72,Prefer not to say
+data/cough/072_2026-11-08_19-01-05_3.wav,cough,72,Prefer not to say
+data/throat_clear/072_2026-11-08_19-01-05_1.wav,throat_clear,72,Prefer not to say
+data/throat_clear/072_2026-11-08_19-01-05_2.wav,throat_clear,72,Prefer not to say
+data/throat_clear/072_2026-11-08_19-01-05_3.wav,throat_clear,72,Prefer not to say
+data/speech/072_2026-11-08_19-01-05_1.wav,speech,72,Prefer not to say
+data/speech/072_2026-11-08_19-01-05_2.wav,speech,72,Prefer not to say
+data/speech/072_2026-11-08_19-01-05_3.wav,speech,72,Prefer not to say
+data/cough/073_2026-11-08_19-17-34_1.wav,cough,73,No symptoms
+data/cough/073_2026-11-08_19-17-34_2.wav,cough,73,No symptoms
+data/cough/073_2026-11-08_19-17-34_3.wav,cough,73,No symptoms
+data/throat_clear/073_2026-11-08_19-17-34_1.wav,throat_clear,73,No symptoms
+data/throat_clear/073_2026-11-08_19-17-34_2.wav,throat_clear,73,No symptoms
+data/throat_clear/073_2026-11-08_19-17-34_3.wav,throat_clear,73,No symptoms
+data/speech/073_2026-11-08_19-17-34_1.wav,speech,73,No symptoms
+data/speech/073_2026-11-08_19-17-34_2.wav,speech,73,No symptoms
+data/speech/073_2026-11-08_19-17-34_3.wav,speech,73,No symptoms
+data/cough/074_2026-11-08_19-35-28_1.wav,cough,74,No symptoms
+data/cough/074_2026-11-08_19-35-28_2.wav,cough,74,No symptoms
+data/cough/074_2026-11-08_19-35-28_3.wav,cough,74,No symptoms
+data/throat_clear/074_2026-11-08_19-35-28_1.wav,throat_clear,74,No symptoms
+data/throat_clear/074_2026-11-08_19-35-28_2.wav,throat_clear,74,No symptoms
+data/throat_clear/074_2026-11-08_19-35-28_3.wav,throat_clear,74,No symptoms
+data/speech/074_2026-11-08_19-35-28_1.wav,speech,74,No symptoms
+data/speech/074_2026-11-08_19-35-28_2.wav,speech,74,No symptoms
+data/speech/074_2026-11-08_19-35-28_3.wav,speech,74,No symptoms
+data/cough/075_2026-11-08_19-36-17_1.wav,cough,75,No symptoms
+data/cough/075_2026-11-08_19-36-17_2.wav,cough,75,No symptoms
+data/cough/075_2026-11-08_19-36-17_3.wav,cough,75,No symptoms
+data/throat_clear/075_2026-11-08_19-36-17_1.wav,throat_clear,75,No symptoms
+data/throat_clear/075_2026-11-08_19-36-17_2.wav,throat_clear,75,No symptoms
+data/throat_clear/075_2026-11-08_19-36-17_3.wav,throat_clear,75,No symptoms
+data/speech/075_2026-11-08_19-36-17_1.wav,speech,75,No symptoms
+data/speech/075_2026-11-08_19-36-17_2.wav,speech,75,No symptoms
+data/speech/075_2026-11-08_19-36-17_3.wav,speech,75,No symptoms
+data/cough/076_2026-11-08_19-41-13_1.wav,cough,76,No symptoms
+data/cough/076_2026-11-08_19-41-13_2.wav,cough,76,No symptoms
+data/cough/076_2026-11-08_19-41-13_3.wav,cough,76,No symptoms
+data/throat_clear/076_2026-11-08_19-41-13_1.wav,throat_clear,76,No symptoms
+data/throat_clear/076_2026-11-08_19-41-13_2.wav,throat_clear,76,No symptoms
+data/throat_clear/076_2026-11-08_19-41-13_3.wav,throat_clear,76,No symptoms
+data/speech/076_2026-11-08_19-41-13_1.wav,speech,76,No symptoms
+data/speech/076_2026-11-08_19-41-13_2.wav,speech,76,No symptoms
+data/speech/076_2026-11-08_19-41-13_3.wav,speech,76,No symptoms
+data/cough/077_2026-11-08_19-41-55_1.wav,cough,77,No symptoms
+data/cough/077_2026-11-08_19-41-55_2.wav,cough,77,No symptoms
+data/cough/077_2026-11-08_19-41-55_3.wav,cough,77,No symptoms
+data/throat_clear/077_2026-11-08_19-41-55_1.wav,throat_clear,77,No symptoms
+data/throat_clear/077_2026-11-08_19-41-55_2.wav,throat_clear,77,No symptoms
+data/throat_clear/077_2026-11-08_19-41-55_3.wav,throat_clear,77,No symptoms
+data/speech/077_2026-11-08_19-41-55_1.wav,speech,77,No symptoms
+data/speech/077_2026-11-08_19-41-55_2.wav,speech,77,No symptoms
+data/speech/077_2026-11-08_19-41-55_3.wav,speech,77,No symptoms
+data/cough/078_2026-11-08_19-42-24_1.wav,cough,78,No symptoms
+data/cough/078_2026-11-08_19-42-24_2.wav,cough,78,No symptoms
+data/cough/078_2026-11-08_19-42-24_3.wav,cough,78,No symptoms
+data/throat_clear/078_2026-11-08_19-42-24_1.wav,throat_clear,78,No symptoms
+data/throat_clear/078_2026-11-08_19-42-24_2.wav,throat_clear,78,No symptoms
+data/throat_clear/078_2026-11-08_19-42-24_3.wav,throat_clear,78,No symptoms
+data/speech/078_2026-11-08_19-42-24_1.wav,speech,78,No symptoms
+data/speech/078_2026-11-08_19-42-24_2.wav,speech,78,No symptoms
+data/speech/078_2026-11-08_19-42-24_3.wav,speech,78,No symptoms
+data/cough/079_2026-11-08_19-43-26_1.wav,cough,79,Prefer not to say
+data/cough/079_2026-11-08_19-43-26_2.wav,cough,79,Prefer not to say
+data/cough/079_2026-11-08_19-43-26_3.wav,cough,79,Prefer not to say
+data/throat_clear/079_2026-11-08_19-43-26_1.wav,throat_clear,79,Prefer not to say
+data/throat_clear/079_2026-11-08_19-43-26_2.wav,throat_clear,79,Prefer not to say
+data/throat_clear/079_2026-11-08_19-43-26_3.wav,throat_clear,79,Prefer not to say
+data/speech/079_2026-11-08_19-43-26_1.wav,speech,79,Prefer not to say
+data/speech/079_2026-11-08_19-43-26_2.wav,speech,79,Prefer not to say
+data/speech/079_2026-11-08_19-43-26_3.wav,speech,79,Prefer not to say
+data/cough/080_2026-11-08_19-46-43_1.wav,cough,80,Prefer not to say
+data/cough/080_2026-11-08_19-46-43_2.wav,cough,80,Prefer not to say
+data/cough/080_2026-11-08_19-46-43_3.wav,cough,80,Prefer not to say
+data/throat_clear/080_2026-11-08_19-46-43_1.wav,throat_clear,80,Prefer not to say
+data/throat_clear/080_2026-11-08_19-46-43_2.wav,throat_clear,80,Prefer not to say
+data/throat_clear/080_2026-11-08_19-46-43_3.wav,throat_clear,80,Prefer not to say
+data/speech/080_2026-11-08_19-46-43_1.wav,speech,80,Prefer not to say
+data/speech/080_2026-11-08_19-46-43_2.wav,speech,80,Prefer not to say
+data/speech/080_2026-11-08_19-46-43_3.wav,speech,80,Prefer not to say
+data/cough/081_2026-11-08_20-24-19_1.wav,cough,81,Noticeable cold or cough
+data/cough/081_2026-11-08_20-24-19_2.wav,cough,81,Noticeable cold or cough
+data/cough/081_2026-11-08_20-24-19_3.wav,cough,81,Noticeable cold or cough
+data/throat_clear/081_2026-11-08_20-24-19_1.wav,throat_clear,81,Noticeable cold or cough
+data/throat_clear/081_2026-11-08_20-24-19_2.wav,throat_clear,81,Noticeable cold or cough
+data/throat_clear/081_2026-11-08_20-24-19_3.wav,throat_clear,81,Noticeable cold or cough
+data/speech/081_2026-11-08_20-24-19_1.wav,speech,81,Noticeable cold or cough
+data/speech/081_2026-11-08_20-24-19_2.wav,speech,81,Noticeable cold or cough
+data/speech/081_2026-11-08_20-24-19_3.wav,speech,81,Noticeable cold or cough
+data/cough/082_2026-11-08_20-25-28_1.wav,cough,82,Noticeable cold or cough
+data/cough/082_2026-11-08_20-25-28_2.wav,cough,82,Noticeable cold or cough
+data/cough/082_2026-11-08_20-25-28_3.wav,cough,82,Noticeable cold or cough
+data/throat_clear/082_2026-11-08_20-25-28_1.wav,throat_clear,82,Noticeable cold or cough
+data/throat_clear/082_2026-11-08_20-25-28_2.wav,throat_clear,82,Noticeable cold or cough
+data/throat_clear/082_2026-11-08_20-25-28_3.wav,throat_clear,82,Noticeable cold or cough
+data/speech/082_2026-11-08_20-25-28_1.wav,speech,82,Noticeable cold or cough
+data/speech/082_2026-11-08_20-25-28_2.wav,speech,82,Noticeable cold or cough
+data/speech/082_2026-11-08_20-25-28_3.wav,speech,82,Noticeable cold or cough
+data/cough/083_2026-11-08_20-26-24_1.wav,cough,83,Mild cold or allergy symptoms
+data/cough/083_2026-11-08_20-26-24_2.wav,cough,83,Mild cold or allergy symptoms
+data/cough/083_2026-11-08_20-26-24_3.wav,cough,83,Mild cold or allergy symptoms
+data/throat_clear/083_2026-11-08_20-26-24_1.wav,throat_clear,83,Mild cold or allergy symptoms
+data/throat_clear/083_2026-11-08_20-26-24_2.wav,throat_clear,83,Mild cold or allergy symptoms
+data/throat_clear/083_2026-11-08_20-26-24_3.wav,throat_clear,83,Mild cold or allergy symptoms
+data/speech/083_2026-11-08_20-26-24_1.wav,speech,83,Mild cold or allergy symptoms
+data/speech/083_2026-11-08_20-26-24_2.wav,speech,83,Mild cold or allergy symptoms
+data/speech/083_2026-11-08_20-26-24_3.wav,speech,83,Mild cold or allergy symptoms
+data/cough/084_2026-11-08_20-27-17_1.wav,cough,84,Noticeable cold or cough
+data/cough/084_2026-11-08_20-27-17_2.wav,cough,84,Noticeable cold or cough
+data/cough/084_2026-11-08_20-27-17_3.wav,cough,84,Noticeable cold or cough
+data/throat_clear/084_2026-11-08_20-27-17_1.wav,throat_clear,84,Noticeable cold or cough
+data/throat_clear/084_2026-11-08_20-27-17_2.wav,throat_clear,84,Noticeable cold or cough
+data/throat_clear/084_2026-11-08_20-27-17_3.wav,throat_clear,84,Noticeable cold or cough
+data/speech/084_2026-11-08_20-27-17_1.wav,speech,84,Noticeable cold or cough
+data/speech/084_2026-11-08_20-27-17_2.wav,speech,84,Noticeable cold or cough
+data/speech/084_2026-11-08_20-27-17_3.wav,speech,84,Noticeable cold or cough
+data/cough/085_2026-11-08_20-28-23_1.wav,cough,85,Mild cold or allergy symptoms
+data/cough/085_2026-11-08_20-28-23_2.wav,cough,85,Mild cold or allergy symptoms
+data/cough/085_2026-11-08_20-28-23_3.wav,cough,85,Mild cold or allergy symptoms
+data/throat_clear/085_2026-11-08_20-28-23_1.wav,throat_clear,85,Mild cold or allergy symptoms
+data/throat_clear/085_2026-11-08_20-28-23_2.wav,throat_clear,85,Mild cold or allergy symptoms
+data/throat_clear/085_2026-11-08_20-28-23_3.wav,throat_clear,85,Mild cold or allergy symptoms
+data/speech/085_2026-11-08_20-28-23_1.wav,speech,85,Mild cold or allergy symptoms
+data/speech/085_2026-11-08_20-28-23_2.wav,speech,85,Mild cold or allergy symptoms
+data/speech/085_2026-11-08_20-28-23_3.wav,speech,85,Mild cold or allergy symptoms
+data/cough/086_2026-11-08_20-28-43_1.wav,cough,86,Mild cold or allergy symptoms
+data/cough/086_2026-11-08_20-28-43_2.wav,cough,86,Mild cold or allergy symptoms
+data/cough/086_2026-11-08_20-28-43_3.wav,cough,86,Mild cold or allergy symptoms
+data/throat_clear/086_2026-11-08_20-28-43_1.wav,throat_clear,86,Mild cold or allergy symptoms
+data/throat_clear/086_2026-11-08_20-28-43_2.wav,throat_clear,86,Mild cold or allergy symptoms
+data/throat_clear/086_2026-11-08_20-28-43_3.wav,throat_clear,86,Mild cold or allergy symptoms
+data/speech/086_2026-11-08_20-28-43_1.wav,speech,86,Mild cold or allergy symptoms
+data/speech/086_2026-11-08_20-28-43_2.wav,speech,86,Mild cold or allergy symptoms
+data/speech/086_2026-11-08_20-28-43_3.wav,speech,86,Mild cold or allergy symptoms
+data/cough/087_2026-11-08_20-40-40_1.wav,cough,87,Mild cold or allergy symptoms
+data/cough/087_2026-11-08_20-40-40_2.wav,cough,87,Mild cold or allergy symptoms
+data/cough/087_2026-11-08_20-40-40_3.wav,cough,87,Mild cold or allergy symptoms
+data/throat_clear/087_2026-11-08_20-40-40_1.wav,throat_clear,87,Mild cold or allergy symptoms
+data/throat_clear/087_2026-11-08_20-40-40_2.wav,throat_clear,87,Mild cold or allergy symptoms
+data/throat_clear/087_2026-11-08_20-40-40_3.wav,throat_clear,87,Mild cold or allergy symptoms
+data/speech/087_2026-11-08_20-40-40_1.wav,speech,87,Mild cold or allergy symptoms
+data/speech/087_2026-11-08_20-40-40_2.wav,speech,87,Mild cold or allergy symptoms
+data/speech/087_2026-11-08_20-40-40_3.wav,speech,87,Mild cold or allergy symptoms
+data/cough/088_2026-11-08_21-12-40_1.wav,cough,88,Mild cold or allergy symptoms
+data/cough/088_2026-11-08_21-12-40_2.wav,cough,88,Mild cold or allergy symptoms
+data/cough/088_2026-11-08_21-12-40_3.wav,cough,88,Mild cold or allergy symptoms
+data/throat_clear/088_2026-11-08_21-12-40_1.wav,throat_clear,88,Mild cold or allergy symptoms
+data/throat_clear/088_2026-11-08_21-12-40_2.wav,throat_clear,88,Mild cold or allergy symptoms
+data/throat_clear/088_2026-11-08_21-12-40_3.wav,throat_clear,88,Mild cold or allergy symptoms
+data/speech/088_2026-11-08_21-12-40_1.wav,speech,88,Mild cold or allergy symptoms
+data/speech/088_2026-11-08_21-12-40_2.wav,speech,88,Mild cold or allergy symptoms
+data/speech/088_2026-11-08_21-12-40_3.wav,speech,88,Mild cold or allergy symptoms
+data/cough/089_2026-11-08_21-14-34_1.wav,cough,89,Mild cold or allergy symptoms
+data/cough/089_2026-11-08_21-14-34_2.wav,cough,89,Mild cold or allergy symptoms
+data/cough/089_2026-11-08_21-14-34_3.wav,cough,89,Mild cold or allergy symptoms
+data/throat_clear/089_2026-11-08_21-14-34_1.wav,throat_clear,89,Mild cold or allergy symptoms
+data/throat_clear/089_2026-11-08_21-14-34_2.wav,throat_clear,89,Mild cold or allergy symptoms
+data/throat_clear/089_2026-11-08_21-14-34_3.wav,throat_clear,89,Mild cold or allergy symptoms
+data/speech/089_2026-11-08_21-14-34_1.wav,speech,89,Mild cold or allergy symptoms
+data/speech/089_2026-11-08_21-14-34_2.wav,speech,89,Mild cold or allergy symptoms
+data/speech/089_2026-11-08_21-14-34_3.wav,speech,89,Mild cold or allergy symptoms
+data/cough/090_2026-11-08_21-16-05_1.wav,cough,90,Mild cold or allergy symptoms
+data/cough/090_2026-11-08_21-16-05_2.wav,cough,90,Mild cold or allergy symptoms
+data/cough/090_2026-11-08_21-16-05_3.wav,cough,90,Mild cold or allergy symptoms
+data/throat_clear/090_2026-11-08_21-16-05_1.wav,throat_clear,90,Mild cold or allergy symptoms
+data/throat_clear/090_2026-11-08_21-16-05_2.wav,throat_clear,90,Mild cold or allergy symptoms
+data/throat_clear/090_2026-11-08_21-16-05_3.wav,throat_clear,90,Mild cold or allergy symptoms
+data/speech/090_2026-11-08_21-16-05_1.wav,speech,90,Mild cold or allergy symptoms
+data/speech/090_2026-11-08_21-16-05_2.wav,speech,90,Mild cold or allergy symptoms
+data/speech/090_2026-11-08_21-16-05_3.wav,speech,90,Mild cold or allergy symptoms
+data/cough/091_2026-11-08_21-41-47_1.wav,cough,91,No symptoms
+data/cough/091_2026-11-08_21-41-47_2.wav,cough,91,No symptoms
+data/cough/091_2026-11-08_21-41-47_3.wav,cough,91,No symptoms
+data/throat_clear/091_2026-11-08_21-41-47_1.wav,throat_clear,91,No symptoms
+data/throat_clear/091_2026-11-08_21-41-47_2.wav,throat_clear,91,No symptoms
+data/throat_clear/091_2026-11-08_21-41-47_3.wav,throat_clear,91,No symptoms
+data/speech/091_2026-11-08_21-41-47_1.wav,speech,91,No symptoms
+data/speech/091_2026-11-08_21-41-47_2.wav,speech,91,No symptoms
+data/speech/091_2026-11-08_21-41-47_3.wav,speech,91,No symptoms
+data/cough/092_2026-11-08_22-49-37_1.wav,cough,92,No symptoms
+data/cough/092_2026-11-08_22-49-37_2.wav,cough,92,No symptoms
+data/cough/092_2026-11-08_22-49-37_3.wav,cough,92,No symptoms
+data/throat_clear/092_2026-11-08_22-49-37_1.wav,throat_clear,92,No symptoms
+data/throat_clear/092_2026-11-08_22-49-37_2.wav,throat_clear,92,No symptoms
+data/throat_clear/092_2026-11-08_22-49-37_3.wav,throat_clear,92,No symptoms
+data/speech/092_2026-11-08_22-49-37_1.wav,speech,92,No symptoms
+data/speech/092_2026-11-08_22-49-37_2.wav,speech,92,No symptoms
+data/speech/092_2026-11-08_22-49-37_3.wav,speech,92,No symptoms
+data/cough/093_2026-11-08_22-50-38_1.wav,cough,93,No symptoms
+data/cough/093_2026-11-08_22-50-38_2.wav,cough,93,No symptoms
+data/cough/093_2026-11-08_22-50-38_3.wav,cough,93,No symptoms
+data/throat_clear/093_2026-11-08_22-50-38_1.wav,throat_clear,93,No symptoms
+data/throat_clear/093_2026-11-08_22-50-38_2.wav,throat_clear,93,No symptoms
+data/throat_clear/093_2026-11-08_22-50-38_3.wav,throat_clear,93,No symptoms
+data/speech/093_2026-11-08_22-50-38_1.wav,speech,93,No symptoms
+data/speech/093_2026-11-08_22-50-38_2.wav,speech,93,No symptoms
+data/speech/093_2026-11-08_22-50-38_3.wav,speech,93,No symptoms
+data/cough/094_2026-11-08_22-52-00_1.wav,cough,94,No symptoms
+data/cough/094_2026-11-08_22-52-00_2.wav,cough,94,No symptoms
+data/cough/094_2026-11-08_22-52-00_3.wav,cough,94,No symptoms
+data/throat_clear/094_2026-11-08_22-52-00_1.wav,throat_clear,94,No symptoms
+data/throat_clear/094_2026-11-08_22-52-00_2.wav,throat_clear,94,No symptoms
+data/throat_clear/094_2026-11-08_22-52-00_3.wav,throat_clear,94,No symptoms
+data/speech/094_2026-11-08_22-52-00_1.wav,speech,94,No symptoms
+data/speech/094_2026-11-08_22-52-00_2.wav,speech,94,No symptoms
+data/speech/094_2026-11-08_22-52-00_3.wav,speech,94,No symptoms
+data/cough/095_2026-11-08_22-52-40_1.wav,cough,95,Mild cold or allergy symptoms
+data/cough/095_2026-11-08_22-52-40_2.wav,cough,95,Mild cold or allergy symptoms
+data/cough/095_2026-11-08_22-52-40_3.wav,cough,95,Mild cold or allergy symptoms
+data/throat_clear/095_2026-11-08_22-52-40_1.wav,throat_clear,95,Mild cold or allergy symptoms
+data/throat_clear/095_2026-11-08_22-52-40_2.wav,throat_clear,95,Mild cold or allergy symptoms
+data/throat_clear/095_2026-11-08_22-52-40_3.wav,throat_clear,95,Mild cold or allergy symptoms
+data/speech/095_2026-11-08_22-52-40_1.wav,speech,95,Mild cold or allergy symptoms
+data/speech/095_2026-11-08_22-52-40_2.wav,speech,95,Mild cold or allergy symptoms
+data/speech/095_2026-11-08_22-52-40_3.wav,speech,95,Mild cold or allergy symptoms
+data/cough/096_2026-11-08_22-52-58_1.wav,cough,96,No symptoms
+data/cough/096_2026-11-08_22-52-58_2.wav,cough,96,No symptoms
+data/cough/096_2026-11-08_22-52-58_3.wav,cough,96,No symptoms
+data/throat_clear/096_2026-11-08_22-52-58_1.wav,throat_clear,96,No symptoms
+data/throat_clear/096_2026-11-08_22-52-58_2.wav,throat_clear,96,No symptoms
+data/throat_clear/096_2026-11-08_22-52-58_3.wav,throat_clear,96,No symptoms
+data/speech/096_2026-11-08_22-52-58_1.wav,speech,96,No symptoms
+data/speech/096_2026-11-08_22-52-58_2.wav,speech,96,No symptoms
+data/speech/096_2026-11-08_22-52-58_3.wav,speech,96,No symptoms
+data/cough/097_2026-11-08_22-54-16_1.wav,cough,97,Mild cold or allergy symptoms
+data/cough/097_2026-11-08_22-54-16_2.wav,cough,97,Mild cold or allergy symptoms
+data/cough/097_2026-11-08_22-54-16_3.wav,cough,97,Mild cold or allergy symptoms
+data/throat_clear/097_2026-11-08_22-54-16_1.wav,throat_clear,97,Mild cold or allergy symptoms
+data/throat_clear/097_2026-11-08_22-54-16_2.wav,throat_clear,97,Mild cold or allergy symptoms
+data/throat_clear/097_2026-11-08_22-54-16_3.wav,throat_clear,97,Mild cold or allergy symptoms
+data/speech/097_2026-11-08_22-54-16_1.wav,speech,97,Mild cold or allergy symptoms
+data/speech/097_2026-11-08_22-54-16_2.wav,speech,97,Mild cold or allergy symptoms
+data/speech/097_2026-11-08_22-54-16_3.wav,speech,97,Mild cold or allergy symptoms
+data/cough/098_2026-11-08_23-44-01_1.wav,cough,98,No symptoms
+data/cough/098_2026-11-08_23-44-01_2.wav,cough,98,No symptoms
+data/cough/098_2026-11-08_23-44-01_3.wav,cough,98,No symptoms
+data/throat_clear/098_2026-11-08_23-44-01_1.wav,throat_clear,98,No symptoms
+data/throat_clear/098_2026-11-08_23-44-01_2.wav,throat_clear,98,No symptoms
+data/throat_clear/098_2026-11-08_23-44-01_3.wav,throat_clear,98,No symptoms
+data/speech/098_2026-11-08_23-44-01_1.wav,speech,98,No symptoms
+data/speech/098_2026-11-08_23-44-01_2.wav,speech,98,No symptoms
+data/speech/098_2026-11-08_23-44-01_3.wav,speech,98,No symptoms
+data/cough/099_2026-11-09_01-16-22_1.wav,cough,99,No symptoms
+data/cough/099_2026-11-09_01-16-22_2.wav,cough,99,No symptoms
+data/cough/099_2026-11-09_01-16-22_3.wav,cough,99,No symptoms
+data/throat_clear/099_2026-11-09_01-16-22_1.wav,throat_clear,99,No symptoms
+data/throat_clear/099_2026-11-09_01-16-22_2.wav,throat_clear,99,No symptoms
+data/throat_clear/099_2026-11-09_01-16-22_3.wav,throat_clear,99,No symptoms
+data/speech/099_2026-11-09_01-16-22_1.wav,speech,99,No symptoms
+data/speech/099_2026-11-09_01-16-22_2.wav,speech,99,No symptoms
+data/speech/099_2026-11-09_01-16-22_3.wav,speech,99,No symptoms
+data/cough/100_2026-11-09_01-22-38_1.wav,cough,100,No symptoms
+data/cough/100_2026-11-09_01-22-38_2.wav,cough,100,No symptoms
+data/cough/100_2026-11-09_01-22-38_3.wav,cough,100,No symptoms
+data/throat_clear/100_2026-11-09_01-22-38_1.wav,throat_clear,100,No symptoms
+data/throat_clear/100_2026-11-09_01-22-38_2.wav,throat_clear,100,No symptoms
+data/throat_clear/100_2026-11-09_01-22-38_3.wav,throat_clear,100,No symptoms
+data/speech/100_2026-11-09_01-22-38_1.wav,speech,100,No symptoms
+data/speech/100_2026-11-09_01-22-38_2.wav,speech,100,No symptoms
+data/speech/100_2026-11-09_01-22-38_3.wav,speech,100,No symptoms
+data/cough/101_2026-11-09_01-23-54_1.wav,cough,101,Mild cold or allergy symptoms
+data/cough/101_2026-11-09_01-23-54_2.wav,cough,101,Mild cold or allergy symptoms
+data/cough/101_2026-11-09_01-23-54_3.wav,cough,101,Mild cold or allergy symptoms
+data/throat_clear/101_2026-11-09_01-23-54_1.wav,throat_clear,101,Mild cold or allergy symptoms
+data/throat_clear/101_2026-11-09_01-23-54_2.wav,throat_clear,101,Mild cold or allergy symptoms
+data/throat_clear/101_2026-11-09_01-23-54_3.wav,throat_clear,101,Mild cold or allergy symptoms
+data/speech/101_2026-11-09_01-23-54_1.wav,speech,101,Mild cold or allergy symptoms
+data/speech/101_2026-11-09_01-23-54_2.wav,speech,101,Mild cold or allergy symptoms
+data/speech/101_2026-11-09_01-23-54_3.wav,speech,101,Mild cold or allergy symptoms
+data/cough/102_2026-11-09_01-24-52_1.wav,cough,102,Mild cold or allergy symptoms
+data/cough/102_2026-11-09_01-24-52_2.wav,cough,102,Mild cold or allergy symptoms
+data/cough/102_2026-11-09_01-24-52_3.wav,cough,102,Mild cold or allergy symptoms
+data/throat_clear/102_2026-11-09_01-24-52_1.wav,throat_clear,102,Mild cold or allergy symptoms
+data/throat_clear/102_2026-11-09_01-24-52_2.wav,throat_clear,102,Mild cold or allergy symptoms
+data/throat_clear/102_2026-11-09_01-24-52_3.wav,throat_clear,102,Mild cold or allergy symptoms
+data/speech/102_2026-11-09_01-24-52_1.wav,speech,102,Mild cold or allergy symptoms
+data/speech/102_2026-11-09_01-24-52_2.wav,speech,102,Mild cold or allergy symptoms
+data/speech/102_2026-11-09_01-24-52_3.wav,speech,102,Mild cold or allergy symptoms
+data/cough/103_2026-11-09_01-25-27_1.wav,cough,103,No symptoms
+data/cough/103_2026-11-09_01-25-27_2.wav,cough,103,No symptoms
+data/cough/103_2026-11-09_01-25-27_3.wav,cough,103,No symptoms
+data/throat_clear/103_2026-11-09_01-25-27_1.wav,throat_clear,103,No symptoms
+data/throat_clear/103_2026-11-09_01-25-27_2.wav,throat_clear,103,No symptoms
+data/throat_clear/103_2026-11-09_01-25-27_3.wav,throat_clear,103,No symptoms
+data/speech/103_2026-11-09_01-25-27_1.wav,speech,103,No symptoms
+data/speech/103_2026-11-09_01-25-27_2.wav,speech,103,No symptoms
+data/speech/103_2026-11-09_01-25-27_3.wav,speech,103,No symptoms
+data/cough/104_2026-11-09_01-26-22_1.wav,cough,104,Mild cold or allergy symptoms
+data/cough/104_2026-11-09_01-26-22_2.wav,cough,104,Mild cold or allergy symptoms
+data/cough/104_2026-11-09_01-26-22_3.wav,cough,104,Mild cold or allergy symptoms
+data/throat_clear/104_2026-11-09_01-26-22_1.wav,throat_clear,104,Mild cold or allergy symptoms
+data/throat_clear/104_2026-11-09_01-26-22_2.wav,throat_clear,104,Mild cold or allergy symptoms
+data/throat_clear/104_2026-11-09_01-26-22_3.wav,throat_clear,104,Mild cold or allergy symptoms
+data/speech/104_2026-11-09_01-26-22_1.wav,speech,104,Mild cold or allergy symptoms
+data/speech/104_2026-11-09_01-26-22_2.wav,speech,104,Mild cold or allergy symptoms
+data/speech/104_2026-11-09_01-26-22_3.wav,speech,104,Mild cold or allergy symptoms
+data/cough/105_2026-11-09_01-40-54_1.wav,cough,105,No symptoms
+data/cough/105_2026-11-09_01-40-54_2.wav,cough,105,No symptoms
+data/cough/105_2026-11-09_01-40-54_3.wav,cough,105,No symptoms
+data/throat_clear/105_2026-11-09_01-40-54_1.wav,throat_clear,105,No symptoms
+data/throat_clear/105_2026-11-09_01-40-54_2.wav,throat_clear,105,No symptoms
+data/throat_clear/105_2026-11-09_01-40-54_3.wav,throat_clear,105,No symptoms
+data/speech/105_2026-11-09_01-40-54_1.wav,speech,105,No symptoms
+data/speech/105_2026-11-09_01-40-54_2.wav,speech,105,No symptoms
+data/speech/105_2026-11-09_01-40-54_3.wav,speech,105,No symptoms
+data/cough/106_2026-11-09_01-45-46_1.wav,cough,106,No symptoms
+data/cough/106_2026-11-09_01-45-46_2.wav,cough,106,No symptoms
+data/cough/106_2026-11-09_01-45-46_3.wav,cough,106,No symptoms
+data/throat_clear/106_2026-11-09_01-45-46_1.wav,throat_clear,106,No symptoms
+data/throat_clear/106_2026-11-09_01-45-46_2.wav,throat_clear,106,No symptoms
+data/throat_clear/106_2026-11-09_01-45-46_3.wav,throat_clear,106,No symptoms
+data/speech/106_2026-11-09_01-45-46_1.wav,speech,106,No symptoms
+data/speech/106_2026-11-09_01-45-46_2.wav,speech,106,No symptoms
+data/speech/106_2026-11-09_01-45-46_3.wav,speech,106,No symptoms
+data/cough/107_2026-11-09_01-46-42_1.wav,cough,107,No symptoms
+data/cough/107_2026-11-09_01-46-42_2.wav,cough,107,No symptoms
+data/cough/107_2026-11-09_01-46-42_3.wav,cough,107,No symptoms
+data/throat_clear/107_2026-11-09_01-46-42_1.wav,throat_clear,107,No symptoms
+data/throat_clear/107_2026-11-09_01-46-42_2.wav,throat_clear,107,No symptoms
+data/throat_clear/107_2026-11-09_01-46-42_3.wav,throat_clear,107,No symptoms
+data/speech/107_2026-11-09_01-46-42_1.wav,speech,107,No symptoms
+data/speech/107_2026-11-09_01-46-42_2.wav,speech,107,No symptoms
+data/speech/107_2026-11-09_01-46-42_3.wav,speech,107,No symptoms
+data/cough/108_2026-11-09_01-47-40_1.wav,cough,108,No symptoms
+data/cough/108_2026-11-09_01-47-40_2.wav,cough,108,No symptoms
+data/cough/108_2026-11-09_01-47-40_3.wav,cough,108,No symptoms
+data/throat_clear/108_2026-11-09_01-47-40_1.wav,throat_clear,108,No symptoms
+data/throat_clear/108_2026-11-09_01-47-40_2.wav,throat_clear,108,No symptoms
+data/throat_clear/108_2026-11-09_01-47-40_3.wav,throat_clear,108,No symptoms
+data/speech/108_2026-11-09_01-47-40_1.wav,speech,108,No symptoms
+data/speech/108_2026-11-09_01-47-40_2.wav,speech,108,No symptoms
+data/speech/108_2026-11-09_01-47-40_3.wav,speech,108,No symptoms
+data/cough/109_2026-11-09_01-48-41_1.wav,cough,109,No symptoms
+data/cough/109_2026-11-09_01-48-41_2.wav,cough,109,No symptoms
+data/cough/109_2026-11-09_01-48-41_3.wav,cough,109,No symptoms
+data/throat_clear/109_2026-11-09_01-48-41_1.wav,throat_clear,109,No symptoms
+data/throat_clear/109_2026-11-09_01-48-41_2.wav,throat_clear,109,No symptoms
+data/throat_clear/109_2026-11-09_01-48-41_3.wav,throat_clear,109,No symptoms
+data/speech/109_2026-11-09_01-48-41_1.wav,speech,109,No symptoms
+data/speech/109_2026-11-09_01-48-41_2.wav,speech,109,No symptoms
+data/speech/109_2026-11-09_01-48-41_3.wav,speech,109,No symptoms
+data/cough/110_2026-11-09_01-52-27_1.wav,cough,110,No symptoms
+data/cough/110_2026-11-09_01-52-27_2.wav,cough,110,No symptoms
+data/cough/110_2026-11-09_01-52-27_3.wav,cough,110,No symptoms
+data/throat_clear/110_2026-11-09_01-52-27_1.wav,throat_clear,110,No symptoms
+data/throat_clear/110_2026-11-09_01-52-27_2.wav,throat_clear,110,No symptoms
+data/throat_clear/110_2026-11-09_01-52-27_3.wav,throat_clear,110,No symptoms
+data/speech/110_2026-11-09_01-52-27_1.wav,speech,110,No symptoms
+data/speech/110_2026-11-09_01-52-27_2.wav,speech,110,No symptoms
+data/speech/110_2026-11-09_01-52-27_3.wav,speech,110,No symptoms
+data/cough/111_2026-11-09_01-56-57_1.wav,cough,111,No symptoms
+data/cough/111_2026-11-09_01-56-57_2.wav,cough,111,No symptoms
+data/cough/111_2026-11-09_01-56-57_3.wav,cough,111,No symptoms
+data/throat_clear/111_2026-11-09_01-56-57_1.wav,throat_clear,111,No symptoms
+data/throat_clear/111_2026-11-09_01-56-57_2.wav,throat_clear,111,No symptoms
+data/throat_clear/111_2026-11-09_01-56-57_3.wav,throat_clear,111,No symptoms
+data/speech/111_2026-11-09_01-56-57_1.wav,speech,111,No symptoms
+data/speech/111_2026-11-09_01-56-57_2.wav,speech,111,No symptoms
+data/speech/111_2026-11-09_01-56-57_3.wav,speech,111,No symptoms
+data/cough/112_2026-11-09_01-57-58_1.wav,cough,112,No symptoms
+data/cough/112_2026-11-09_01-57-58_2.wav,cough,112,No symptoms
+data/cough/112_2026-11-09_01-57-58_3.wav,cough,112,No symptoms
+data/throat_clear/112_2026-11-09_01-57-58_1.wav,throat_clear,112,No symptoms
+data/throat_clear/112_2026-11-09_01-57-58_2.wav,throat_clear,112,No symptoms
+data/throat_clear/112_2026-11-09_01-57-58_3.wav,throat_clear,112,No symptoms
+data/speech/112_2026-11-09_01-57-58_1.wav,speech,112,No symptoms
+data/speech/112_2026-11-09_01-57-58_2.wav,speech,112,No symptoms
+data/speech/112_2026-11-09_01-57-58_3.wav,speech,112,No symptoms
+data/cough/113_2026-11-09_01-59-12_1.wav,cough,113,No symptoms
+data/cough/113_2026-11-09_01-59-12_2.wav,cough,113,No symptoms
+data/cough/113_2026-11-09_01-59-12_3.wav,cough,113,No symptoms
+data/throat_clear/113_2026-11-09_01-59-12_1.wav,throat_clear,113,No symptoms
+data/throat_clear/113_2026-11-09_01-59-12_2.wav,throat_clear,113,No symptoms
+data/throat_clear/113_2026-11-09_01-59-12_3.wav,throat_clear,113,No symptoms
+data/speech/113_2026-11-09_01-59-12_1.wav,speech,113,No symptoms
+data/speech/113_2026-11-09_01-59-12_2.wav,speech,113,No symptoms
+data/speech/113_2026-11-09_01-59-12_3.wav,speech,113,No symptoms
+data/cough/114_2026-11-09_02-01-13_1.wav,cough,114,Mild cold or allergy symptoms
+data/cough/114_2026-11-09_02-01-13_2.wav,cough,114,Mild cold or allergy symptoms
+data/cough/114_2026-11-09_02-01-13_3.wav,cough,114,Mild cold or allergy symptoms
+data/throat_clear/114_2026-11-09_02-01-13_1.wav,throat_clear,114,Mild cold or allergy symptoms
+data/throat_clear/114_2026-11-09_02-01-13_2.wav,throat_clear,114,Mild cold or allergy symptoms
+data/throat_clear/114_2026-11-09_02-01-13_3.wav,throat_clear,114,Mild cold or allergy symptoms
+data/speech/114_2026-11-09_02-01-13_1.wav,speech,114,Mild cold or allergy symptoms
+data/speech/114_2026-11-09_02-01-13_2.wav,speech,114,Mild cold or allergy symptoms
+data/speech/114_2026-11-09_02-01-13_3.wav,speech,114,Mild cold or allergy symptoms
+data/cough/115_2026-11-09_02-02-46_1.wav,cough,115,Mild cold or allergy symptoms
+data/cough/115_2026-11-09_02-02-46_2.wav,cough,115,Mild cold or allergy symptoms
+data/cough/115_2026-11-09_02-02-46_3.wav,cough,115,Mild cold or allergy symptoms
+data/throat_clear/115_2026-11-09_02-02-46_1.wav,throat_clear,115,Mild cold or allergy symptoms
+data/throat_clear/115_2026-11-09_02-02-46_2.wav,throat_clear,115,Mild cold or allergy symptoms
+data/throat_clear/115_2026-11-09_02-02-46_3.wav,throat_clear,115,Mild cold or allergy symptoms
+data/speech/115_2026-11-09_02-02-46_1.wav,speech,115,Mild cold or allergy symptoms
+data/speech/115_2026-11-09_02-02-46_2.wav,speech,115,Mild cold or allergy symptoms
+data/speech/115_2026-11-09_02-02-46_3.wav,speech,115,Mild cold or allergy symptoms
+data/cough/116_2026-11-09_02-04-17_1.wav,cough,116,No symptoms
+data/cough/116_2026-11-09_02-04-17_2.wav,cough,116,No symptoms
+data/cough/116_2026-11-09_02-04-17_3.wav,cough,116,No symptoms
+data/throat_clear/116_2026-11-09_02-04-17_1.wav,throat_clear,116,No symptoms
+data/throat_clear/116_2026-11-09_02-04-17_2.wav,throat_clear,116,No symptoms
+data/throat_clear/116_2026-11-09_02-04-17_3.wav,throat_clear,116,No symptoms
+data/speech/116_2026-11-09_02-04-17_1.wav,speech,116,No symptoms
+data/speech/116_2026-11-09_02-04-17_2.wav,speech,116,No symptoms
+data/speech/116_2026-11-09_02-04-17_3.wav,speech,116,No symptoms
+data/cough/117_2026-11-09_02-06-42_1.wav,cough,117,No symptoms
+data/cough/117_2026-11-09_02-06-42_2.wav,cough,117,No symptoms
+data/cough/117_2026-11-09_02-06-42_3.wav,cough,117,No symptoms
+data/throat_clear/117_2026-11-09_02-06-42_1.wav,throat_clear,117,No symptoms
+data/throat_clear/117_2026-11-09_02-06-42_2.wav,throat_clear,117,No symptoms
+data/throat_clear/117_2026-11-09_02-06-42_3.wav,throat_clear,117,No symptoms
+data/speech/117_2026-11-09_02-06-42_1.wav,speech,117,No symptoms
+data/speech/117_2026-11-09_02-06-42_2.wav,speech,117,No symptoms
+data/speech/117_2026-11-09_02-06-42_3.wav,speech,117,No symptoms
+data/cough/118_2026-11-09_02-07-53_1.wav,cough,118,No symptoms
+data/cough/118_2026-11-09_02-07-53_2.wav,cough,118,No symptoms
+data/cough/118_2026-11-09_02-07-53_3.wav,cough,118,No symptoms
+data/throat_clear/118_2026-11-09_02-07-53_1.wav,throat_clear,118,No symptoms
+data/throat_clear/118_2026-11-09_02-07-53_2.wav,throat_clear,118,No symptoms
+data/throat_clear/118_2026-11-09_02-07-53_3.wav,throat_clear,118,No symptoms
+data/speech/118_2026-11-09_02-07-53_1.wav,speech,118,No symptoms
+data/speech/118_2026-11-09_02-07-53_2.wav,speech,118,No symptoms
+data/speech/118_2026-11-09_02-07-53_3.wav,speech,118,No symptoms
+data/cough/119_2026-11-09_02-08-53_1.wav,cough,119,No symptoms
+data/cough/119_2026-11-09_02-08-53_2.wav,cough,119,No symptoms
+data/cough/119_2026-11-09_02-08-53_3.wav,cough,119,No symptoms
+data/throat_clear/119_2026-11-09_02-08-53_1.wav,throat_clear,119,No symptoms
+data/throat_clear/119_2026-11-09_02-08-53_2.wav,throat_clear,119,No symptoms
+data/throat_clear/119_2026-11-09_02-08-53_3.wav,throat_clear,119,No symptoms
+data/speech/119_2026-11-09_02-08-53_1.wav,speech,119,No symptoms
+data/speech/119_2026-11-09_02-08-53_2.wav,speech,119,No symptoms
+data/speech/119_2026-11-09_02-08-53_3.wav,speech,119,No symptoms
+data/cough/120_2026-11-09_02-09-53_1.wav,cough,120,No symptoms
+data/cough/120_2026-11-09_02-09-53_2.wav,cough,120,No symptoms
+data/cough/120_2026-11-09_02-09-53_3.wav,cough,120,No symptoms
+data/throat_clear/120_2026-11-09_02-09-53_1.wav,throat_clear,120,No symptoms
+data/throat_clear/120_2026-11-09_02-09-53_2.wav,throat_clear,120,No symptoms
+data/throat_clear/120_2026-11-09_02-09-53_3.wav,throat_clear,120,No symptoms
+data/speech/120_2026-11-09_02-09-53_1.wav,speech,120,No symptoms
+data/speech/120_2026-11-09_02-09-53_2.wav,speech,120,No symptoms
+data/speech/120_2026-11-09_02-09-53_3.wav,speech,120,No symptoms
+data/cough/121_2026-11-09_02-10-44_1.wav,cough,121,No symptoms
+data/cough/121_2026-11-09_02-10-44_2.wav,cough,121,No symptoms
+data/cough/121_2026-11-09_02-10-44_3.wav,cough,121,No symptoms
+data/throat_clear/121_2026-11-09_02-10-44_1.wav,throat_clear,121,No symptoms
+data/throat_clear/121_2026-11-09_02-10-44_2.wav,throat_clear,121,No symptoms
+data/throat_clear/121_2026-11-09_02-10-44_3.wav,throat_clear,121,No symptoms
+data/speech/121_2026-11-09_02-10-44_1.wav,speech,121,No symptoms
+data/speech/121_2026-11-09_02-10-44_2.wav,speech,121,No symptoms
+data/speech/121_2026-11-09_02-10-44_3.wav,speech,121,No symptoms
+data/cough/122_2026-11-09_02-17-57_1.wav,cough,122,No symptoms
+data/cough/122_2026-11-09_02-17-57_2.wav,cough,122,No symptoms
+data/cough/122_2026-11-09_02-17-57_3.wav,cough,122,No symptoms
+data/throat_clear/122_2026-11-09_02-17-57_1.wav,throat_clear,122,No symptoms
+data/throat_clear/122_2026-11-09_02-17-57_2.wav,throat_clear,122,No symptoms
+data/throat_clear/122_2026-11-09_02-17-57_3.wav,throat_clear,122,No symptoms
+data/speech/122_2026-11-09_02-17-57_1.wav,speech,122,No symptoms
+data/speech/122_2026-11-09_02-17-57_2.wav,speech,122,No symptoms
+data/speech/122_2026-11-09_02-17-57_3.wav,speech,122,No symptoms
+data/cough/123_2026-11-09_02-18-44_1.wav,cough,123,No symptoms
+data/cough/123_2026-11-09_02-18-44_2.wav,cough,123,No symptoms
+data/cough/123_2026-11-09_02-18-44_3.wav,cough,123,No symptoms
+data/throat_clear/123_2026-11-09_02-18-44_1.wav,throat_clear,123,No symptoms
+data/throat_clear/123_2026-11-09_02-18-44_2.wav,throat_clear,123,No symptoms
+data/throat_clear/123_2026-11-09_02-18-44_3.wav,throat_clear,123,No symptoms
+data/speech/123_2026-11-09_02-18-44_1.wav,speech,123,No symptoms
+data/speech/123_2026-11-09_02-18-44_2.wav,speech,123,No symptoms
+data/speech/123_2026-11-09_02-18-44_3.wav,speech,123,No symptoms
+data/cough/124_2026-11-09_02-40-37_1.wav,cough,124,No symptoms
+data/cough/124_2026-11-09_02-40-37_2.wav,cough,124,No symptoms
+data/cough/124_2026-11-09_02-40-37_3.wav,cough,124,No symptoms
+data/throat_clear/124_2026-11-09_02-40-37_1.wav,throat_clear,124,No symptoms
+data/throat_clear/124_2026-11-09_02-40-37_2.wav,throat_clear,124,No symptoms
+data/throat_clear/124_2026-11-09_02-40-37_3.wav,throat_clear,124,No symptoms
+data/speech/124_2026-11-09_02-40-37_1.wav,speech,124,No symptoms
+data/speech/124_2026-11-09_02-40-37_2.wav,speech,124,No symptoms
+data/speech/124_2026-11-09_02-40-37_3.wav,speech,124,No symptoms
+data/cough/125_2026-11-09_02-52-20_1.wav,cough,125,No symptoms
+data/cough/125_2026-11-09_02-52-20_2.wav,cough,125,No symptoms
+data/cough/125_2026-11-09_02-52-20_3.wav,cough,125,No symptoms
+data/throat_clear/125_2026-11-09_02-52-20_1.wav,throat_clear,125,No symptoms
+data/throat_clear/125_2026-11-09_02-52-20_2.wav,throat_clear,125,No symptoms
+data/throat_clear/125_2026-11-09_02-52-20_3.wav,throat_clear,125,No symptoms
+data/speech/125_2026-11-09_02-52-20_1.wav,speech,125,No symptoms
+data/speech/125_2026-11-09_02-52-20_2.wav,speech,125,No symptoms
+data/speech/125_2026-11-09_02-52-20_3.wav,speech,125,No symptoms
+data/cough/126_2026-11-09_03-11-25_1.wav,cough,126,Noticeable cold or cough
+data/cough/126_2026-11-09_03-11-25_2.wav,cough,126,Noticeable cold or cough
+data/cough/126_2026-11-09_03-11-25_3.wav,cough,126,Noticeable cold or cough
+data/throat_clear/126_2026-11-09_03-11-25_1.wav,throat_clear,126,Noticeable cold or cough
+data/throat_clear/126_2026-11-09_03-11-25_2.wav,throat_clear,126,Noticeable cold or cough
+data/throat_clear/126_2026-11-09_03-11-25_3.wav,throat_clear,126,Noticeable cold or cough
+data/speech/126_2026-11-09_03-11-25_1.wav,speech,126,Noticeable cold or cough
+data/speech/126_2026-11-09_03-11-25_2.wav,speech,126,Noticeable cold or cough
+data/speech/126_2026-11-09_03-11-25_3.wav,speech,126,Noticeable cold or cough
+data/cough/127_2026-11-09_03-21-06_1.wav,cough,127,Noticeable cold or cough
+data/cough/127_2026-11-09_03-21-06_2.wav,cough,127,Noticeable cold or cough
+data/cough/127_2026-11-09_03-21-06_3.wav,cough,127,Noticeable cold or cough
+data/throat_clear/127_2026-11-09_03-21-06_1.wav,throat_clear,127,Noticeable cold or cough
+data/throat_clear/127_2026-11-09_03-21-06_2.wav,throat_clear,127,Noticeable cold or cough
+data/throat_clear/127_2026-11-09_03-21-06_3.wav,throat_clear,127,Noticeable cold or cough
+data/speech/127_2026-11-09_03-21-06_1.wav,speech,127,Noticeable cold or cough
+data/speech/127_2026-11-09_03-21-06_2.wav,speech,127,Noticeable cold or cough
+data/speech/127_2026-11-09_03-21-06_3.wav,speech,127,Noticeable cold or cough
+data/cough/128_2026-11-09_03-21-48_1.wav,cough,128,Noticeable cold or cough
+data/cough/128_2026-11-09_03-21-48_2.wav,cough,128,Noticeable cold or cough
+data/cough/128_2026-11-09_03-21-48_3.wav,cough,128,Noticeable cold or cough
+data/throat_clear/128_2026-11-09_03-21-48_1.wav,throat_clear,128,Noticeable cold or cough
+data/throat_clear/128_2026-11-09_03-21-48_2.wav,throat_clear,128,Noticeable cold or cough
+data/throat_clear/128_2026-11-09_03-21-48_3.wav,throat_clear,128,Noticeable cold or cough
+data/speech/128_2026-11-09_03-21-48_1.wav,speech,128,Noticeable cold or cough
+data/speech/128_2026-11-09_03-21-48_2.wav,speech,128,Noticeable cold or cough
+data/speech/128_2026-11-09_03-21-48_3.wav,speech,128,Noticeable cold or cough
+data/cough/129_2026-11-09_03-21-50_1.wav,cough,129,No symptoms
+data/cough/129_2026-11-09_03-21-50_2.wav,cough,129,No symptoms
+data/cough/129_2026-11-09_03-21-50_3.wav,cough,129,No symptoms
+data/throat_clear/129_2026-11-09_03-21-50_1.wav,throat_clear,129,No symptoms
+data/throat_clear/129_2026-11-09_03-21-50_2.wav,throat_clear,129,No symptoms
+data/throat_clear/129_2026-11-09_03-21-50_3.wav,throat_clear,129,No symptoms
+data/speech/129_2026-11-09_03-21-50_1.wav,speech,129,No symptoms
+data/speech/129_2026-11-09_03-21-50_2.wav,speech,129,No symptoms
+data/speech/129_2026-11-09_03-21-50_3.wav,speech,129,No symptoms
+data/cough/130_2026-11-09_03-24-44_1.wav,cough,130,Noticeable cold or cough
+data/cough/130_2026-11-09_03-24-44_2.wav,cough,130,Noticeable cold or cough
+data/cough/130_2026-11-09_03-24-44_3.wav,cough,130,Noticeable cold or cough
+data/throat_clear/130_2026-11-09_03-24-44_1.wav,throat_clear,130,Noticeable cold or cough
+data/throat_clear/130_2026-11-09_03-24-44_2.wav,throat_clear,130,Noticeable cold or cough
+data/throat_clear/130_2026-11-09_03-24-44_3.wav,throat_clear,130,Noticeable cold or cough
+data/speech/130_2026-11-09_03-24-44_1.wav,speech,130,Noticeable cold or cough
+data/speech/130_2026-11-09_03-24-44_2.wav,speech,130,Noticeable cold or cough
+data/speech/130_2026-11-09_03-24-44_3.wav,speech,130,Noticeable cold or cough
+data/cough/131_2026-11-09_03-27-42_1.wav,cough,131,Noticeable cold or cough
+data/cough/131_2026-11-09_03-27-42_2.wav,cough,131,Noticeable cold or cough
+data/cough/131_2026-11-09_03-27-42_3.wav,cough,131,Noticeable cold or cough
+data/throat_clear/131_2026-11-09_03-27-42_1.wav,throat_clear,131,Noticeable cold or cough
+data/throat_clear/131_2026-11-09_03-27-42_2.wav,throat_clear,131,Noticeable cold or cough
+data/throat_clear/131_2026-11-09_03-27-42_3.wav,throat_clear,131,Noticeable cold or cough
+data/speech/131_2026-11-09_03-27-42_1.wav,speech,131,Noticeable cold or cough
+data/speech/131_2026-11-09_03-27-42_2.wav,speech,131,Noticeable cold or cough
+data/speech/131_2026-11-09_03-27-42_3.wav,speech,131,Noticeable cold or cough
+data/cough/132_2026-11-09_03-32-53_1.wav,cough,132,No symptoms
+data/cough/132_2026-11-09_03-32-53_2.wav,cough,132,No symptoms
+data/cough/132_2026-11-09_03-32-53_3.wav,cough,132,No symptoms
+data/throat_clear/132_2026-11-09_03-32-53_1.wav,throat_clear,132,No symptoms
+data/throat_clear/132_2026-11-09_03-32-53_2.wav,throat_clear,132,No symptoms
+data/throat_clear/132_2026-11-09_03-32-53_3.wav,throat_clear,132,No symptoms
+data/speech/132_2026-11-09_03-32-53_1.wav,speech,132,No symptoms
+data/speech/132_2026-11-09_03-32-53_2.wav,speech,132,No symptoms
+data/speech/132_2026-11-09_03-32-53_3.wav,speech,132,No symptoms
+data/cough/133_2026-11-09_03-34-19_1.wav,cough,133,No symptoms
+data/cough/133_2026-11-09_03-34-19_2.wav,cough,133,No symptoms
+data/cough/133_2026-11-09_03-34-19_3.wav,cough,133,No symptoms
+data/throat_clear/133_2026-11-09_03-34-19_1.wav,throat_clear,133,No symptoms
+data/throat_clear/133_2026-11-09_03-34-19_2.wav,throat_clear,133,No symptoms
+data/throat_clear/133_2026-11-09_03-34-19_3.wav,throat_clear,133,No symptoms
+data/speech/133_2026-11-09_03-34-19_1.wav,speech,133,No symptoms
+data/speech/133_2026-11-09_03-34-19_2.wav,speech,133,No symptoms
+data/speech/133_2026-11-09_03-34-19_3.wav,speech,133,No symptoms
+data/cough/134_2026-11-09_03-36-41_1.wav,cough,134,No symptoms
+data/cough/134_2026-11-09_03-36-41_2.wav,cough,134,No symptoms
+data/cough/134_2026-11-09_03-36-41_3.wav,cough,134,No symptoms
+data/throat_clear/134_2026-11-09_03-36-41_1.wav,throat_clear,134,No symptoms
+data/throat_clear/134_2026-11-09_03-36-41_2.wav,throat_clear,134,No symptoms
+data/throat_clear/134_2026-11-09_03-36-41_3.wav,throat_clear,134,No symptoms
+data/speech/134_2026-11-09_03-36-41_1.wav,speech,134,No symptoms
+data/speech/134_2026-11-09_03-36-41_2.wav,speech,134,No symptoms
+data/speech/134_2026-11-09_03-36-41_3.wav,speech,134,No symptoms
+data/cough/135_2026-11-09_04-07-55_1.wav,cough,135,No symptoms
+data/cough/135_2026-11-09_04-07-55_2.wav,cough,135,No symptoms
+data/cough/135_2026-11-09_04-07-55_3.wav,cough,135,No symptoms
+data/throat_clear/135_2026-11-09_04-07-55_1.wav,throat_clear,135,No symptoms
+data/throat_clear/135_2026-11-09_04-07-55_2.wav,throat_clear,135,No symptoms
+data/throat_clear/135_2026-11-09_04-07-55_3.wav,throat_clear,135,No symptoms
+data/speech/135_2026-11-09_04-07-55_1.wav,speech,135,No symptoms
+data/speech/135_2026-11-09_04-07-55_2.wav,speech,135,No symptoms
+data/speech/135_2026-11-09_04-07-55_3.wav,speech,135,No symptoms
+data/cough/136_2026-11-09_04-08-53_1.wav,cough,136,No symptoms
+data/cough/136_2026-11-09_04-08-53_2.wav,cough,136,No symptoms
+data/cough/136_2026-11-09_04-08-53_3.wav,cough,136,No symptoms
+data/throat_clear/136_2026-11-09_04-08-53_1.wav,throat_clear,136,No symptoms
+data/throat_clear/136_2026-11-09_04-08-53_2.wav,throat_clear,136,No symptoms
+data/throat_clear/136_2026-11-09_04-08-53_3.wav,throat_clear,136,No symptoms
+data/speech/136_2026-11-09_04-08-53_1.wav,speech,136,No symptoms
+data/speech/136_2026-11-09_04-08-53_2.wav,speech,136,No symptoms
+data/speech/136_2026-11-09_04-08-53_3.wav,speech,136,No symptoms
+data/cough/137_2026-11-09_04-09-55_1.wav,cough,137,No symptoms
+data/cough/137_2026-11-09_04-09-55_2.wav,cough,137,No symptoms
+data/cough/137_2026-11-09_04-09-55_3.wav,cough,137,No symptoms
+data/throat_clear/137_2026-11-09_04-09-55_1.wav,throat_clear,137,No symptoms
+data/throat_clear/137_2026-11-09_04-09-55_2.wav,throat_clear,137,No symptoms
+data/throat_clear/137_2026-11-09_04-09-55_3.wav,throat_clear,137,No symptoms
+data/speech/137_2026-11-09_04-09-55_1.wav,speech,137,No symptoms
+data/speech/137_2026-11-09_04-09-55_2.wav,speech,137,No symptoms
+data/speech/137_2026-11-09_04-09-55_3.wav,speech,137,No symptoms
+data/cough/138_2026-11-09_04-10-42_1.wav,cough,138,No symptoms
+data/cough/138_2026-11-09_04-10-42_2.wav,cough,138,No symptoms
+data/cough/138_2026-11-09_04-10-42_3.wav,cough,138,No symptoms
+data/throat_clear/138_2026-11-09_04-10-42_1.wav,throat_clear,138,No symptoms
+data/throat_clear/138_2026-11-09_04-10-42_2.wav,throat_clear,138,No symptoms
+data/throat_clear/138_2026-11-09_04-10-42_3.wav,throat_clear,138,No symptoms
+data/speech/138_2026-11-09_04-10-42_1.wav,speech,138,No symptoms
+data/speech/138_2026-11-09_04-10-42_2.wav,speech,138,No symptoms
+data/speech/138_2026-11-09_04-10-42_3.wav,speech,138,No symptoms
+data/cough/139_2026-11-09_04-11-42_1.wav,cough,139,No symptoms
+data/cough/139_2026-11-09_04-11-42_2.wav,cough,139,No symptoms
+data/cough/139_2026-11-09_04-11-42_3.wav,cough,139,No symptoms
+data/throat_clear/139_2026-11-09_04-11-42_1.wav,throat_clear,139,No symptoms
+data/throat_clear/139_2026-11-09_04-11-42_2.wav,throat_clear,139,No symptoms
+data/throat_clear/139_2026-11-09_04-11-42_3.wav,throat_clear,139,No symptoms
+data/speech/139_2026-11-09_04-11-42_1.wav,speech,139,No symptoms
+data/speech/139_2026-11-09_04-11-42_2.wav,speech,139,No symptoms
+data/speech/139_2026-11-09_04-11-42_3.wav,speech,139,No symptoms
+data/cough/140_2026-11-09_04-12-32_1.wav,cough,140,Mild cold or allergy symptoms
+data/cough/140_2026-11-09_04-12-32_2.wav,cough,140,Mild cold or allergy symptoms
+data/cough/140_2026-11-09_04-12-32_3.wav,cough,140,Mild cold or allergy symptoms
+data/throat_clear/140_2026-11-09_04-12-32_1.wav,throat_clear,140,Mild cold or allergy symptoms
+data/throat_clear/140_2026-11-09_04-12-32_2.wav,throat_clear,140,Mild cold or allergy symptoms
+data/throat_clear/140_2026-11-09_04-12-32_3.wav,throat_clear,140,Mild cold or allergy symptoms
+data/speech/140_2026-11-09_04-12-32_1.wav,speech,140,Mild cold or allergy symptoms
+data/speech/140_2026-11-09_04-12-32_2.wav,speech,140,Mild cold or allergy symptoms
+data/speech/140_2026-11-09_04-12-32_3.wav,speech,140,Mild cold or allergy symptoms
+data/cough/141_2026-11-09_04-13-07_1.wav,cough,141,Mild cold or allergy symptoms
+data/cough/141_2026-11-09_04-13-07_2.wav,cough,141,Mild cold or allergy symptoms
+data/cough/141_2026-11-09_04-13-07_3.wav,cough,141,Mild cold or allergy symptoms
+data/throat_clear/141_2026-11-09_04-13-07_1.wav,throat_clear,141,Mild cold or allergy symptoms
+data/throat_clear/141_2026-11-09_04-13-07_2.wav,throat_clear,141,Mild cold or allergy symptoms
+data/throat_clear/141_2026-11-09_04-13-07_3.wav,throat_clear,141,Mild cold or allergy symptoms
+data/speech/141_2026-11-09_04-13-07_1.wav,speech,141,Mild cold or allergy symptoms
+data/speech/141_2026-11-09_04-13-07_2.wav,speech,141,Mild cold or allergy symptoms
+data/speech/141_2026-11-09_04-13-07_3.wav,speech,141,Mild cold or allergy symptoms
+data/cough/142_2026-11-09_04-23-55_1.wav,cough,142,No symptoms
+data/cough/142_2026-11-09_04-23-55_2.wav,cough,142,No symptoms
+data/cough/142_2026-11-09_04-23-55_3.wav,cough,142,No symptoms
+data/throat_clear/142_2026-11-09_04-23-55_1.wav,throat_clear,142,No symptoms
+data/throat_clear/142_2026-11-09_04-23-55_2.wav,throat_clear,142,No symptoms
+data/throat_clear/142_2026-11-09_04-23-55_3.wav,throat_clear,142,No symptoms
+data/speech/142_2026-11-09_04-23-55_1.wav,speech,142,No symptoms
+data/speech/142_2026-11-09_04-23-55_2.wav,speech,142,No symptoms
+data/speech/142_2026-11-09_04-23-55_3.wav,speech,142,No symptoms
+data/cough/143_2026-11-09_04-25-19_1.wav,cough,143,No symptoms
+data/cough/143_2026-11-09_04-25-19_2.wav,cough,143,No symptoms
+data/cough/143_2026-11-09_04-25-19_3.wav,cough,143,No symptoms
+data/throat_clear/143_2026-11-09_04-25-19_1.wav,throat_clear,143,No symptoms
+data/throat_clear/143_2026-11-09_04-25-19_2.wav,throat_clear,143,No symptoms
+data/throat_clear/143_2026-11-09_04-25-19_3.wav,throat_clear,143,No symptoms
+data/speech/143_2026-11-09_04-25-19_1.wav,speech,143,No symptoms
+data/speech/143_2026-11-09_04-25-19_2.wav,speech,143,No symptoms
+data/speech/143_2026-11-09_04-25-19_3.wav,speech,143,No symptoms
+data/cough/144_2026-11-09_04-26-44_1.wav,cough,144,Mild cold or allergy symptoms
+data/cough/144_2026-11-09_04-26-44_2.wav,cough,144,Mild cold or allergy symptoms
+data/cough/144_2026-11-09_04-26-44_3.wav,cough,144,Mild cold or allergy symptoms
+data/throat_clear/144_2026-11-09_04-26-44_1.wav,throat_clear,144,Mild cold or allergy symptoms
+data/throat_clear/144_2026-11-09_04-26-44_2.wav,throat_clear,144,Mild cold or allergy symptoms
+data/throat_clear/144_2026-11-09_04-26-44_3.wav,throat_clear,144,Mild cold or allergy symptoms
+data/speech/144_2026-11-09_04-26-44_1.wav,speech,144,Mild cold or allergy symptoms
+data/speech/144_2026-11-09_04-26-44_2.wav,speech,144,Mild cold or allergy symptoms
+data/speech/144_2026-11-09_04-26-44_3.wav,speech,144,Mild cold or allergy symptoms
+data/cough/145_2026-11-09_04-27-26_1.wav,cough,145,Mild cold or allergy symptoms
+data/cough/145_2026-11-09_04-27-26_2.wav,cough,145,Mild cold or allergy symptoms
+data/cough/145_2026-11-09_04-27-26_3.wav,cough,145,Mild cold or allergy symptoms
+data/throat_clear/145_2026-11-09_04-27-26_1.wav,throat_clear,145,Mild cold or allergy symptoms
+data/throat_clear/145_2026-11-09_04-27-26_2.wav,throat_clear,145,Mild cold or allergy symptoms
+data/throat_clear/145_2026-11-09_04-27-26_3.wav,throat_clear,145,Mild cold or allergy symptoms
+data/speech/145_2026-11-09_04-27-26_1.wav,speech,145,Mild cold or allergy symptoms
+data/speech/145_2026-11-09_04-27-26_2.wav,speech,145,Mild cold or allergy symptoms
+data/speech/145_2026-11-09_04-27-26_3.wav,speech,145,Mild cold or allergy symptoms
+data/cough/146_2026-11-09_04-33-17_1.wav,cough,146,Mild cold or allergy symptoms
+data/cough/146_2026-11-09_04-33-17_2.wav,cough,146,Mild cold or allergy symptoms
+data/cough/146_2026-11-09_04-33-17_3.wav,cough,146,Mild cold or allergy symptoms
+data/throat_clear/146_2026-11-09_04-33-17_1.wav,throat_clear,146,Mild cold or allergy symptoms
+data/throat_clear/146_2026-11-09_04-33-17_2.wav,throat_clear,146,Mild cold or allergy symptoms
+data/throat_clear/146_2026-11-09_04-33-17_3.wav,throat_clear,146,Mild cold or allergy symptoms
+data/speech/146_2026-11-09_04-33-17_1.wav,speech,146,Mild cold or allergy symptoms
+data/speech/146_2026-11-09_04-33-17_2.wav,speech,146,Mild cold or allergy symptoms
+data/speech/146_2026-11-09_04-33-17_3.wav,speech,146,Mild cold or allergy symptoms
+data/cough/147_2026-11-09_04-35-25_1.wav,cough,147,Mild cold or allergy symptoms
+data/cough/147_2026-11-09_04-35-25_2.wav,cough,147,Mild cold or allergy symptoms
+data/cough/147_2026-11-09_04-35-25_3.wav,cough,147,Mild cold or allergy symptoms
+data/throat_clear/147_2026-11-09_04-35-25_1.wav,throat_clear,147,Mild cold or allergy symptoms
+data/throat_clear/147_2026-11-09_04-35-25_2.wav,throat_clear,147,Mild cold or allergy symptoms
+data/throat_clear/147_2026-11-09_04-35-25_3.wav,throat_clear,147,Mild cold or allergy symptoms
+data/speech/147_2026-11-09_04-35-25_1.wav,speech,147,Mild cold or allergy symptoms
+data/speech/147_2026-11-09_04-35-25_2.wav,speech,147,Mild cold or allergy symptoms
+data/speech/147_2026-11-09_04-35-25_3.wav,speech,147,Mild cold or allergy symptoms
+data/cough/148_2026-11-09_04-39-25_1.wav,cough,148,Mild cold or allergy symptoms
+data/cough/148_2026-11-09_04-39-25_2.wav,cough,148,Mild cold or allergy symptoms
+data/cough/148_2026-11-09_04-39-25_3.wav,cough,148,Mild cold or allergy symptoms
+data/throat_clear/148_2026-11-09_04-39-25_1.wav,throat_clear,148,Mild cold or allergy symptoms
+data/throat_clear/148_2026-11-09_04-39-25_2.wav,throat_clear,148,Mild cold or allergy symptoms
+data/throat_clear/148_2026-11-09_04-39-25_3.wav,throat_clear,148,Mild cold or allergy symptoms
+data/speech/148_2026-11-09_04-39-25_1.wav,speech,148,Mild cold or allergy symptoms
+data/speech/148_2026-11-09_04-39-25_2.wav,speech,148,Mild cold or allergy symptoms
+data/speech/148_2026-11-09_04-39-25_3.wav,speech,148,Mild cold or allergy symptoms
+data/cough/149_2026-11-09_04-40-25_1.wav,cough,149,Mild cold or allergy symptoms
+data/cough/149_2026-11-09_04-40-25_2.wav,cough,149,Mild cold or allergy symptoms
+data/cough/149_2026-11-09_04-40-25_3.wav,cough,149,Mild cold or allergy symptoms
+data/throat_clear/149_2026-11-09_04-40-25_1.wav,throat_clear,149,Mild cold or allergy symptoms
+data/throat_clear/149_2026-11-09_04-40-25_2.wav,throat_clear,149,Mild cold or allergy symptoms
+data/throat_clear/149_2026-11-09_04-40-25_3.wav,throat_clear,149,Mild cold or allergy symptoms
+data/speech/149_2026-11-09_04-40-25_1.wav,speech,149,Mild cold or allergy symptoms
+data/speech/149_2026-11-09_04-40-25_2.wav,speech,149,Mild cold or allergy symptoms
+data/speech/149_2026-11-09_04-40-25_3.wav,speech,149,Mild cold or allergy symptoms
+data/cough/150_2026-11-09_04-41-06_1.wav,cough,150,No symptoms
+data/cough/150_2026-11-09_04-41-06_2.wav,cough,150,No symptoms
+data/cough/150_2026-11-09_04-41-06_3.wav,cough,150,No symptoms
+data/throat_clear/150_2026-11-09_04-41-06_1.wav,throat_clear,150,No symptoms
+data/throat_clear/150_2026-11-09_04-41-06_2.wav,throat_clear,150,No symptoms
+data/throat_clear/150_2026-11-09_04-41-06_3.wav,throat_clear,150,No symptoms
+data/speech/150_2026-11-09_04-41-06_1.wav,speech,150,No symptoms
+data/speech/150_2026-11-09_04-41-06_2.wav,speech,150,No symptoms
+data/speech/150_2026-11-09_04-41-06_3.wav,speech,150,No symptoms
+data/cough/151_2026-11-09_04-41-54_1.wav,cough,151,No symptoms
+data/cough/151_2026-11-09_04-41-54_2.wav,cough,151,No symptoms
+data/cough/151_2026-11-09_04-41-54_3.wav,cough,151,No symptoms
+data/throat_clear/151_2026-11-09_04-41-54_1.wav,throat_clear,151,No symptoms
+data/throat_clear/151_2026-11-09_04-41-54_2.wav,throat_clear,151,No symptoms
+data/throat_clear/151_2026-11-09_04-41-54_3.wav,throat_clear,151,No symptoms
+data/speech/151_2026-11-09_04-41-54_1.wav,speech,151,No symptoms
+data/speech/151_2026-11-09_04-41-54_2.wav,speech,151,No symptoms
+data/speech/151_2026-11-09_04-41-54_3.wav,speech,151,No symptoms
+data/cough/152_2026-11-09_04-42-48_1.wav,cough,152,No symptoms
+data/cough/152_2026-11-09_04-42-48_2.wav,cough,152,No symptoms
+data/cough/152_2026-11-09_04-42-48_3.wav,cough,152,No symptoms
+data/throat_clear/152_2026-11-09_04-42-48_1.wav,throat_clear,152,No symptoms
+data/throat_clear/152_2026-11-09_04-42-48_2.wav,throat_clear,152,No symptoms
+data/throat_clear/152_2026-11-09_04-42-48_3.wav,throat_clear,152,No symptoms
+data/speech/152_2026-11-09_04-42-48_1.wav,speech,152,No symptoms
+data/speech/152_2026-11-09_04-42-48_2.wav,speech,152,No symptoms
+data/speech/152_2026-11-09_04-42-48_3.wav,speech,152,No symptoms
+data/cough/153_2026-11-09_04-51-58_1.wav,cough,153,No symptoms
+data/cough/153_2026-11-09_04-51-58_2.wav,cough,153,No symptoms
+data/cough/153_2026-11-09_04-51-58_3.wav,cough,153,No symptoms
+data/throat_clear/153_2026-11-09_04-51-58_1.wav,throat_clear,153,No symptoms
+data/throat_clear/153_2026-11-09_04-51-58_2.wav,throat_clear,153,No symptoms
+data/throat_clear/153_2026-11-09_04-51-58_3.wav,throat_clear,153,No symptoms
+data/speech/153_2026-11-09_04-51-58_1.wav,speech,153,No symptoms
+data/speech/153_2026-11-09_04-51-58_2.wav,speech,153,No symptoms
+data/speech/153_2026-11-09_04-51-58_3.wav,speech,153,No symptoms
+data/cough/154_2026-11-09_04-53-45_1.wav,cough,154,Mild cold or allergy symptoms
+data/cough/154_2026-11-09_04-53-45_2.wav,cough,154,Mild cold or allergy symptoms
+data/cough/154_2026-11-09_04-53-45_3.wav,cough,154,Mild cold or allergy symptoms
+data/throat_clear/154_2026-11-09_04-53-45_1.wav,throat_clear,154,Mild cold or allergy symptoms
+data/throat_clear/154_2026-11-09_04-53-45_2.wav,throat_clear,154,Mild cold or allergy symptoms
+data/throat_clear/154_2026-11-09_04-53-45_3.wav,throat_clear,154,Mild cold or allergy symptoms
+data/speech/154_2026-11-09_04-53-45_1.wav,speech,154,Mild cold or allergy symptoms
+data/speech/154_2026-11-09_04-53-45_2.wav,speech,154,Mild cold or allergy symptoms
+data/speech/154_2026-11-09_04-53-45_3.wav,speech,154,Mild cold or allergy symptoms
+data/cough/155_2026-11-09_04-54-58_1.wav,cough,155,Noticeable cold or cough
+data/cough/155_2026-11-09_04-54-58_2.wav,cough,155,Noticeable cold or cough
+data/cough/155_2026-11-09_04-54-58_3.wav,cough,155,Noticeable cold or cough
+data/throat_clear/155_2026-11-09_04-54-58_1.wav,throat_clear,155,Noticeable cold or cough
+data/throat_clear/155_2026-11-09_04-54-58_2.wav,throat_clear,155,Noticeable cold or cough
+data/throat_clear/155_2026-11-09_04-54-58_3.wav,throat_clear,155,Noticeable cold or cough
+data/speech/155_2026-11-09_04-54-58_1.wav,speech,155,Noticeable cold or cough
+data/speech/155_2026-11-09_04-54-58_2.wav,speech,155,Noticeable cold or cough
+data/speech/155_2026-11-09_04-54-58_3.wav,speech,155,Noticeable cold or cough
+data/cough/156_2026-11-09_04-55-56_1.wav,cough,156,Noticeable cold or cough
+data/cough/156_2026-11-09_04-55-56_2.wav,cough,156,Noticeable cold or cough
+data/cough/156_2026-11-09_04-55-56_3.wav,cough,156,Noticeable cold or cough
+data/throat_clear/156_2026-11-09_04-55-56_1.wav,throat_clear,156,Noticeable cold or cough
+data/throat_clear/156_2026-11-09_04-55-56_2.wav,throat_clear,156,Noticeable cold or cough
+data/throat_clear/156_2026-11-09_04-55-56_3.wav,throat_clear,156,Noticeable cold or cough
+data/speech/156_2026-11-09_04-55-56_1.wav,speech,156,Noticeable cold or cough
+data/speech/156_2026-11-09_04-55-56_2.wav,speech,156,Noticeable cold or cough
+data/speech/156_2026-11-09_04-55-56_3.wav,speech,156,Noticeable cold or cough
+data/cough/157_2026-11-09_04-56-56_1.wav,cough,157,No symptoms
+data/cough/157_2026-11-09_04-56-56_2.wav,cough,157,No symptoms
+data/cough/157_2026-11-09_04-56-56_3.wav,cough,157,No symptoms
+data/throat_clear/157_2026-11-09_04-56-56_1.wav,throat_clear,157,No symptoms
+data/throat_clear/157_2026-11-09_04-56-56_2.wav,throat_clear,157,No symptoms
+data/throat_clear/157_2026-11-09_04-56-56_3.wav,throat_clear,157,No symptoms
+data/speech/157_2026-11-09_04-56-56_1.wav,speech,157,No symptoms
+data/speech/157_2026-11-09_04-56-56_2.wav,speech,157,No symptoms
+data/speech/157_2026-11-09_04-56-56_3.wav,speech,157,No symptoms
+data/cough/158_2026-11-09_05-35-32_1.wav,cough,158,No symptoms
+data/cough/158_2026-11-09_05-35-32_2.wav,cough,158,No symptoms
+data/cough/158_2026-11-09_05-35-32_3.wav,cough,158,No symptoms
+data/throat_clear/158_2026-11-09_05-35-32_1.wav,throat_clear,158,No symptoms
+data/throat_clear/158_2026-11-09_05-35-32_2.wav,throat_clear,158,No symptoms
+data/throat_clear/158_2026-11-09_05-35-32_3.wav,throat_clear,158,No symptoms
+data/speech/158_2026-11-09_05-35-32_1.wav,speech,158,No symptoms
+data/speech/158_2026-11-09_05-35-32_2.wav,speech,158,No symptoms
+data/speech/158_2026-11-09_05-35-32_3.wav,speech,158,No symptoms
+data/cough/159_2026-11-09_05-36-38_1.wav,cough,159,No symptoms
+data/cough/159_2026-11-09_05-36-38_2.wav,cough,159,No symptoms
+data/cough/159_2026-11-09_05-36-38_3.wav,cough,159,No symptoms
+data/throat_clear/159_2026-11-09_05-36-38_1.wav,throat_clear,159,No symptoms
+data/throat_clear/159_2026-11-09_05-36-38_2.wav,throat_clear,159,No symptoms
+data/throat_clear/159_2026-11-09_05-36-38_3.wav,throat_clear,159,No symptoms
+data/speech/159_2026-11-09_05-36-38_1.wav,speech,159,No symptoms
+data/speech/159_2026-11-09_05-36-38_2.wav,speech,159,No symptoms
+data/speech/159_2026-11-09_05-36-38_3.wav,speech,159,No symptoms
+data/cough/160_2026-11-09_05-38-17_1.wav,cough,160,No symptoms
+data/cough/160_2026-11-09_05-38-17_2.wav,cough,160,No symptoms
+data/cough/160_2026-11-09_05-38-17_3.wav,cough,160,No symptoms
+data/throat_clear/160_2026-11-09_05-38-17_1.wav,throat_clear,160,No symptoms
+data/throat_clear/160_2026-11-09_05-38-17_2.wav,throat_clear,160,No symptoms
+data/throat_clear/160_2026-11-09_05-38-17_3.wav,throat_clear,160,No symptoms
+data/speech/160_2026-11-09_05-38-17_1.wav,speech,160,No symptoms
+data/speech/160_2026-11-09_05-38-17_2.wav,speech,160,No symptoms
+data/speech/160_2026-11-09_05-38-17_3.wav,speech,160,No symptoms
+data/cough/161_2026-11-09_05-41-12_1.wav,cough,161,No symptoms
+data/cough/161_2026-11-09_05-41-12_2.wav,cough,161,No symptoms
+data/cough/161_2026-11-09_05-41-12_3.wav,cough,161,No symptoms
+data/throat_clear/161_2026-11-09_05-41-12_1.wav,throat_clear,161,No symptoms
+data/throat_clear/161_2026-11-09_05-41-12_2.wav,throat_clear,161,No symptoms
+data/throat_clear/161_2026-11-09_05-41-12_3.wav,throat_clear,161,No symptoms
+data/speech/161_2026-11-09_05-41-12_1.wav,speech,161,No symptoms
+data/speech/161_2026-11-09_05-41-12_2.wav,speech,161,No symptoms
+data/speech/161_2026-11-09_05-41-12_3.wav,speech,161,No symptoms
+data/cough/162_2026-11-09_06-22-38_1.wav,cough,162,No symptoms
+data/cough/162_2026-11-09_06-22-38_2.wav,cough,162,No symptoms
+data/cough/162_2026-11-09_06-22-38_3.wav,cough,162,No symptoms
+data/throat_clear/162_2026-11-09_06-22-38_1.wav,throat_clear,162,No symptoms
+data/throat_clear/162_2026-11-09_06-22-38_2.wav,throat_clear,162,No symptoms
+data/throat_clear/162_2026-11-09_06-22-38_3.wav,throat_clear,162,No symptoms
+data/speech/162_2026-11-09_06-22-38_1.wav,speech,162,No symptoms
+data/speech/162_2026-11-09_06-22-38_2.wav,speech,162,No symptoms
+data/speech/162_2026-11-09_06-22-38_3.wav,speech,162,No symptoms
+data/cough/163_2026-11-09_06-23-50_1.wav,cough,163,No symptoms
+data/cough/163_2026-11-09_06-23-50_2.wav,cough,163,No symptoms
+data/cough/163_2026-11-09_06-23-50_3.wav,cough,163,No symptoms
+data/throat_clear/163_2026-11-09_06-23-50_1.wav,throat_clear,163,No symptoms
+data/throat_clear/163_2026-11-09_06-23-50_2.wav,throat_clear,163,No symptoms
+data/throat_clear/163_2026-11-09_06-23-50_3.wav,throat_clear,163,No symptoms
+data/speech/163_2026-11-09_06-23-50_1.wav,speech,163,No symptoms
+data/speech/163_2026-11-09_06-23-50_2.wav,speech,163,No symptoms
+data/speech/163_2026-11-09_06-23-50_3.wav,speech,163,No symptoms
+data/cough/164_2026-11-09_06-24-56_1.wav,cough,164,No symptoms
+data/cough/164_2026-11-09_06-24-56_2.wav,cough,164,No symptoms
+data/cough/164_2026-11-09_06-24-56_3.wav,cough,164,No symptoms
+data/throat_clear/164_2026-11-09_06-24-56_1.wav,throat_clear,164,No symptoms
+data/throat_clear/164_2026-11-09_06-24-56_2.wav,throat_clear,164,No symptoms
+data/throat_clear/164_2026-11-09_06-24-56_3.wav,throat_clear,164,No symptoms
+data/speech/164_2026-11-09_06-24-56_1.wav,speech,164,No symptoms
+data/speech/164_2026-11-09_06-24-56_2.wav,speech,164,No symptoms
+data/speech/164_2026-11-09_06-24-56_3.wav,speech,164,No symptoms
+data/cough/165_2026-11-09_06-26-09_1.wav,cough,165,No symptoms
+data/cough/165_2026-11-09_06-26-09_2.wav,cough,165,No symptoms
+data/cough/165_2026-11-09_06-26-09_3.wav,cough,165,No symptoms
+data/throat_clear/165_2026-11-09_06-26-09_1.wav,throat_clear,165,No symptoms
+data/throat_clear/165_2026-11-09_06-26-09_2.wav,throat_clear,165,No symptoms
+data/throat_clear/165_2026-11-09_06-26-09_3.wav,throat_clear,165,No symptoms
+data/speech/165_2026-11-09_06-26-09_1.wav,speech,165,No symptoms
+data/speech/165_2026-11-09_06-26-09_2.wav,speech,165,No symptoms
+data/speech/165_2026-11-09_06-26-09_3.wav,speech,165,No symptoms
+data/cough/166_2026-11-09_06-28-42_1.wav,cough,166,No symptoms
+data/cough/166_2026-11-09_06-28-42_2.wav,cough,166,No symptoms
+data/cough/166_2026-11-09_06-28-42_3.wav,cough,166,No symptoms
+data/throat_clear/166_2026-11-09_06-28-42_1.wav,throat_clear,166,No symptoms
+data/throat_clear/166_2026-11-09_06-28-42_2.wav,throat_clear,166,No symptoms
+data/throat_clear/166_2026-11-09_06-28-42_3.wav,throat_clear,166,No symptoms
+data/speech/166_2026-11-09_06-28-42_1.wav,speech,166,No symptoms
+data/speech/166_2026-11-09_06-28-42_2.wav,speech,166,No symptoms
+data/speech/166_2026-11-09_06-28-42_3.wav,speech,166,No symptoms
+data/cough/167_2026-11-09_06-31-07_1.wav,cough,167,No symptoms
+data/cough/167_2026-11-09_06-31-07_2.wav,cough,167,No symptoms
+data/cough/167_2026-11-09_06-31-07_3.wav,cough,167,No symptoms
+data/throat_clear/167_2026-11-09_06-31-07_1.wav,throat_clear,167,No symptoms
+data/throat_clear/167_2026-11-09_06-31-07_2.wav,throat_clear,167,No symptoms
+data/throat_clear/167_2026-11-09_06-31-07_3.wav,throat_clear,167,No symptoms
+data/speech/167_2026-11-09_06-31-07_1.wav,speech,167,No symptoms
+data/speech/167_2026-11-09_06-31-07_2.wav,speech,167,No symptoms
+data/speech/167_2026-11-09_06-31-07_3.wav,speech,167,No symptoms
+data/cough/168_2026-11-09_19-40-36_1.wav,cough,168,No symptoms
+data/cough/168_2026-11-09_19-40-36_2.wav,cough,168,No symptoms
+data/cough/168_2026-11-09_19-40-36_3.wav,cough,168,No symptoms
+data/throat_clear/168_2026-11-09_19-40-36_1.wav,throat_clear,168,No symptoms
+data/throat_clear/168_2026-11-09_19-40-36_2.wav,throat_clear,168,No symptoms
+data/throat_clear/168_2026-11-09_19-40-36_3.wav,throat_clear,168,No symptoms
+data/speech/168_2026-11-09_19-40-36_1.wav,speech,168,No symptoms
+data/speech/168_2026-11-09_19-40-36_2.wav,speech,168,No symptoms
+data/speech/168_2026-11-09_19-40-36_3.wav,speech,168,No symptoms
+data/cough/169_2026-11-09_19-48-12_1.wav,cough,169,No symptoms
+data/cough/169_2026-11-09_19-48-12_2.wav,cough,169,No symptoms
+data/cough/169_2026-11-09_19-48-12_3.wav,cough,169,No symptoms
+data/throat_clear/169_2026-11-09_19-48-12_1.wav,throat_clear,169,No symptoms
+data/throat_clear/169_2026-11-09_19-48-12_2.wav,throat_clear,169,No symptoms
+data/throat_clear/169_2026-11-09_19-48-12_3.wav,throat_clear,169,No symptoms
+data/speech/169_2026-11-09_19-48-12_1.wav,speech,169,No symptoms
+data/speech/169_2026-11-09_19-48-12_2.wav,speech,169,No symptoms
+data/speech/169_2026-11-09_19-48-12_3.wav,speech,169,No symptoms
+data/cough/170_2026-11-09_20-09-55_1.wav,cough,170,No symptoms
+data/cough/170_2026-11-09_20-09-55_2.wav,cough,170,No symptoms
+data/cough/170_2026-11-09_20-09-55_3.wav,cough,170,No symptoms
+data/throat_clear/170_2026-11-09_20-09-55_1.wav,throat_clear,170,No symptoms
+data/throat_clear/170_2026-11-09_20-09-55_2.wav,throat_clear,170,No symptoms
+data/throat_clear/170_2026-11-09_20-09-55_3.wav,throat_clear,170,No symptoms
+data/speech/170_2026-11-09_20-09-55_1.wav,speech,170,No symptoms
+data/speech/170_2026-11-09_20-09-55_2.wav,speech,170,No symptoms
+data/speech/170_2026-11-09_20-09-55_3.wav,speech,170,No symptoms
+data/cough/171_2026-11-11_03-15-39_1.wav,cough,171,No symptoms
+data/cough/171_2026-11-11_03-15-39_2.wav,cough,171,No symptoms
+data/cough/171_2026-11-11_03-15-39_3.wav,cough,171,No symptoms
+data/throat_clear/171_2026-11-11_03-15-39_1.wav,throat_clear,171,No symptoms
+data/throat_clear/171_2026-11-11_03-15-39_2.wav,throat_clear,171,No symptoms
+data/throat_clear/171_2026-11-11_03-15-39_3.wav,throat_clear,171,No symptoms
+data/speech/171_2026-11-11_03-15-39_1.wav,speech,171,No symptoms
+data/speech/171_2026-11-11_03-15-39_2.wav,speech,171,No symptoms
+data/speech/171_2026-11-11_03-15-39_3.wav,speech,171,No symptoms
+data/cough/172_2026-11-11_03-17-38_1.wav,cough,172,No symptoms
+data/cough/172_2026-11-11_03-17-38_2.wav,cough,172,No symptoms
+data/cough/172_2026-11-11_03-17-38_3.wav,cough,172,No symptoms
+data/throat_clear/172_2026-11-11_03-17-38_1.wav,throat_clear,172,No symptoms
+data/throat_clear/172_2026-11-11_03-17-38_2.wav,throat_clear,172,No symptoms
+data/throat_clear/172_2026-11-11_03-17-38_3.wav,throat_clear,172,No symptoms
+data/speech/172_2026-11-11_03-17-38_1.wav,speech,172,No symptoms
+data/speech/172_2026-11-11_03-17-38_2.wav,speech,172,No symptoms
+data/speech/172_2026-11-11_03-17-38_3.wav,speech,172,No symptoms
+data/cough/173_2026-11-11_03-18-40_1.wav,cough,173,No symptoms
+data/cough/173_2026-11-11_03-18-40_2.wav,cough,173,No symptoms
+data/cough/173_2026-11-11_03-18-40_3.wav,cough,173,No symptoms
+data/throat_clear/173_2026-11-11_03-18-40_1.wav,throat_clear,173,No symptoms
+data/throat_clear/173_2026-11-11_03-18-40_2.wav,throat_clear,173,No symptoms
+data/throat_clear/173_2026-11-11_03-18-40_3.wav,throat_clear,173,No symptoms
+data/speech/173_2026-11-11_03-18-40_1.wav,speech,173,No symptoms
+data/speech/173_2026-11-11_03-18-40_2.wav,speech,173,No symptoms
+data/speech/173_2026-11-11_03-18-40_3.wav,speech,173,No symptoms
+data/cough/174_2026-11-11_07-23-42_1.wav,cough,174,Mild cold or allergy symptoms
+data/cough/174_2026-11-11_07-23-42_2.wav,cough,174,Mild cold or allergy symptoms
+data/cough/174_2026-11-11_07-23-42_3.wav,cough,174,Mild cold or allergy symptoms
+data/throat_clear/174_2026-11-11_07-23-42_1.wav,throat_clear,174,Mild cold or allergy symptoms
+data/throat_clear/174_2026-11-11_07-23-42_2.wav,throat_clear,174,Mild cold or allergy symptoms
+data/throat_clear/174_2026-11-11_07-23-42_3.wav,throat_clear,174,Mild cold or allergy symptoms
+data/speech/174_2026-11-11_07-23-42_1.wav,speech,174,Mild cold or allergy symptoms
+data/speech/174_2026-11-11_07-23-42_2.wav,speech,174,Mild cold or allergy symptoms
+data/speech/174_2026-11-11_07-23-42_3.wav,speech,174,Mild cold or allergy symptoms
