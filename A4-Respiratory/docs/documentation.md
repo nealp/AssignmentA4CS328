@@ -1,6 +1,6 @@
 # CS328 A4 experiment log
 
-Use this log to record feature and model runs as they happen. The experiment order and planned settings are in the [assignment plan](aditya_plan.md). Run the [notebook](A4_respiratory_classification.ipynb) from `A4-Respiratory/` so its relative audio paths resolve.
+Use this log to record feature and model runs as they happen. The experiment order and planned settings are in the [assignment plan](aditya_plan.md). Run the [notebook](../A4_respiratory_classification.ipynb) from `A4-Respiratory/` so its relative audio paths resolve.
 
 ## Dataset and evaluation split
 
@@ -19,18 +19,18 @@ Use the fixed Random Forest with `n_estimators=100` and `random_state=42` for ev
 
 | Run ID | Features | Columns | Validation accuracy | Change vs. F01 (pp) | Validation recall by class | Decision or takeaway |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| F01 | Baseline, first three MFCC means | 3 | — | — | — | Pending |
-| F02 | Baseline + additional MFCC means | — | — | — | — | Pending |
-| F03 | Baseline + MFCC standard deviations | — | — | — | — | Pending |
-| F04 | Baseline + spectral centroid | — | — | — | — | Pending |
-| F05 | Baseline + spectral rolloff | — | — | — | — | Pending |
-| F06 | Baseline + spectral flatness | — | — | — | — | Pending |
-| F07 | Baseline + frequency-band energy ratios | — | — | — | — | Pending |
-| F08 | Baseline + zero-crossing rate | — | — | — | — | Pending |
-| F09 | Baseline + fraction of high-energy frames | — | — | — | — | Pending |
-| F10 | Baseline + all eight groups | — | — | — | — | Pending |
+| F01 | Baseline, first three MFCC means | 3 | 64.87% | 0.00 | 60.22% / 79.57% / 54.84% | 181 of 279 clips correct. Speech had the highest recall. |
+| F02 | Baseline + additional MFCC means | 13 | 81.36% | +16.49 | 89.25% / 95.70% / 59.14% | Tied F10 for the highest cough recall. |
+| F03 | Baseline + MFCC standard deviations | 16 | 88.53% | +23.66 | 86.02% / 98.92% / 80.65% | Highest observed accuracy and throat-clear recall. |
+| F04 | Baseline + spectral centroid | 4 | 70.61% | +5.73 | 73.12% / 83.87% / 54.84% | Most of the gain came from coughs. |
+| F05 | Baseline + spectral rolloff | 4 | 69.53% | +4.66 | 68.82% / 82.80% / 56.99% | Modest recall gains across all classes. |
+| F06 | Baseline + spectral flatness | 4 | 67.74% | +2.87 | 73.12% / 80.65% / 49.46% | Cough recall improved and throat-clear recall fell. |
+| F07 | Baseline + frequency-band energy ratios | 7 | 78.49% | +13.62 | 78.49% / 87.10% / 69.89% | The largest gains were for cough and throat clear. |
+| F08 | Baseline + zero-crossing rate | 4 | 70.97% | +6.09 | 70.97% / 83.87% / 58.06% | Most of the gain came from coughs. |
+| F09 | Baseline + fraction of high-energy frames | 4 | 83.87% | +19.00 | 75.27% / 96.77% / 79.57% | Highest accuracy among the four-column sets. |
+| F10 | Baseline + all eight groups | 35 | 87.46% | +22.58 | 89.25% / 98.92% / 74.19% | Three fewer correct clips than F03, with higher cough recall. |
 
-**Locked feature set** — Pending. Record the winning run ID and exact column names when selected.
+**Locked feature set** — Pending the group's choice. Record the chosen run ID and exact column names here before model tuning.
 
 ## Model experiments
 
@@ -50,4 +50,6 @@ Use the locked feature columns for the Decision Tree and Random Forest. Add a ro
 
 | Date | Run or notebook section | How to reproduce | Decision, result, or open issue |
 | --- | --- | --- | --- |
-| 2026-11-28 | Dataset and split | Run `Train / validation / test split` in the starter notebook and check manifest paths against the WAV files. | Verified 1,566 WAV files and the 90 fit, 31 validation, and 53 test recordings. Experiment results are pending. |
+| 2026-11-28 | Dataset and split | Run `Train / validation / test split` in the starter notebook and check manifest paths against the WAV files. | Verified 1,566 WAV files and the 90 fit, 31 validation, and 53 test recordings. |
+| 2026-11-28 | F01 and candidate extraction | Run the split, `add_my_features`, helper, and baseline cells. | Verified that the split recording IDs are disjoint and all 1,089 training clips produce 35 finite features. The first three columns match the baseline. The high-energy frame threshold is 1% of the strongest frame's power within the clip. |
+| 2026-11-28 | F02–F10 | Run `Assignment-Feature Exploration` after executing the split, feature extraction, and helper cells. | Completed all ten validation comparisons with the same fixed forest. The selected columns are pending. |
