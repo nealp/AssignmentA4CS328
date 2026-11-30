@@ -41,10 +41,43 @@ Use the locked feature columns for the Decision Tree and Random Forest. Add a ro
 | M01 | Decision Tree, default | F03 | `max_depth=5`, `criterion='entropy'`, `random_state=42` | 76.70% | 77.78% | 64.15% / 98.74% / 70.44% | 371 of 477 test clips correct. |
 | M02 | Decision Tree, tuned | F03 | `max_depth=5`, `criterion='gini'`, `random_state=42` | 78.85% | 81.34% | 75.47% / 99.37% / 69.18% | 388 of 477 test clips correct. Depths 5, 8, and 12 tied on validation with `gini`. |
 | M03 | Random Forest, tuned | F03 | `n_estimators=100`, `min_samples_leaf=4`, `max_features='sqrt'`, `random_state=42` | 89.25% | 88.89% | 86.79% / 99.37% / 80.50% | 424 of 477 test clips correct. With the same settings, 100 and 300 trees tied on validation. |
-| M04 | YAMNet, direct scores | Three built-in class scores | Mean across frames, then highest of the three | — | — | — | Pending |
-| M05 | YAMNet + logistic regression | Mean-pooled YAMNet embeddings | Standard scaling and validation-selected `C` | — | — | — | Pending |
 
 **Final assignment pipeline** — The group selected M03, the tuned Random Forest with F03, before held-out evaluation. It scored 89.25% on validation and 88.89% on test. On test, it correctly classified 18 more coughs and 18 more throat clears than the tuned tree, and both models correctly classified 158 speech clips.
+
+## Optional expanded validation grids
+
+The follow-up reused the 16 locked MFCC features and the original fit and validation recordings. The tree grid tried 16 depth and minimum leaf-size combinations with Gini. The forest grid tried 48 depth, minimum leaf-size, and feature-sampling combinations with 100 trees. The grid winner for each model was chosen by validation accuracy.
+
+| Model | Settings | Validation accuracy | Cough recall | Throat-clear recall |
+| --- | --- | ---: | ---: | ---: |
+| Decision Tree, original | Depth 5, minimum leaf 1, Gini | 78.85% | 72.04% | 69.89% |
+| Decision Tree, expanded winner | Depth 5, minimum leaf 12, Gini | 79.57% | 67.74% | 76.34% |
+| Random Forest, original | 100 trees, unlimited depth, minimum leaf 4, `sqrt` features | 89.25% | 90.32% | 78.49% |
+| Random Forest, expanded winner | 100 trees, depth 12, minimum leaf 4, `sqrt` features | 90.32% | 91.40% | 80.65% |
+
+The expanded tree got two more validation clips right, trading lower cough recall for higher throat-clear recall. The expanded forest got three more clips right. These small differences on 31 validation recordings guided the paired experiment. M03 remains the original assignment result.
+
+## Optional held-out comparison with YAMNet
+
+We ran [Google’s frozen YAMNet v1](https://www.kaggle.com/models/google/yamnet/tensorFlow2/yamnet/1) locally once per clip. We averaged its 1,024 embedding values across the frames and matched each vector to its 16 MFCC features by clip path. The result had 1,040 features per clip. For each classifier, we used the settings from the expanded grid in both the MFCC-only and combined runs. We trained both versions on the same 121 recordings and evaluated all five runs on the same 477 test clips. The direct baseline picked the highest of YAMNet’s averaged Cough, Speech, and Throat clearing scores.
+
+| Pipeline | Accuracy | Macro precision | Macro recall | Macro F1 | Correct |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Decision Tree · MFCC | 76.94% | 76.69% | 76.94% | 76.73% | 367 |
+| Decision Tree · MFCC + YAMNet | 80.08% | 79.70% | 80.08% | 79.81% | 382 |
+| Random Forest · MFCC | 89.31% | 89.30% | 89.31% | 89.20% | 426 |
+| Random Forest · MFCC + YAMNet | 90.15% | 90.14% | 90.15% | 90.10% | 430 |
+| YAMNet direct | 56.18% | 41.68% | 56.18% | 45.67% | 268 |
+
+- **Decision Tree.** Adding embeddings improved accuracy by 3.14 percentage points, or 15 clips. Coughs classified correctly increased from 102 to 118. Correct throat clears increased from 110 to 111, and correct speech fell from 155 to 153.
+- **Random Forest.** Adding embeddings improved accuracy by 0.84 points, or four clips. Correct coughs increased from 140 to 142, correct throat clears from 128 to 132, and correct speech fell from 158 to 156. Both runs used `max_features='sqrt'`, which samples four candidates from the 16-column input and 32 from the 1,040-column input at each split.
+- **YAMNet direct.** The baseline got all 159 speech clips and 109 coughs right. It never selected throat clearing as the highest of the three scores, so throat-clear recall was 0%.
+
+These are exploratory results on the existing assignment holdout. The forest’s four-clip gain is small. Use M03 and its error analysis for the main report, and describe the paired experiment as optional. Each test class has 159 clips, so macro recall equals accuracy here.
+
+**Figures and tables** — [Side-by-side metrics](optional_results/metric_comparison.png), [confusion matrices](optional_results/confusion_comparison.png), [all 64 grid settings](optional_results/expanded_grid.csv), [validation comparison](optional_results/validation_comparison.csv), [overall metrics](optional_results/metrics.csv), [per-class metrics](optional_results/per_class.csv), and [per-recording metrics](optional_results/per_recording.csv).
+
+**Reproduce** — From `A4-Respiratory/`, with the existing notebook dependencies and TensorFlow installed, launch `A4_RUN_OPTIONAL=1 jupyter notebook A4_respiratory_classification.ipynb` and run all cells. The optional run was verified with TensorFlow 2.18.1 and scikit-learn 1.5.1. Set `A4_YAMNET_MODEL_DIR` to a local SavedModel directory to reuse a downloaded checkpoint. The optional cells export the tables and figures to `docs/optional_results/`.
 
 ## Development notes
 
